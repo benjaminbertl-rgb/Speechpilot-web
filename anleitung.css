@@ -54,6 +54,9 @@ main.bahn footer {
 }
 main.bahn footer a { color: var(--blass); }
 
+figure { margin: 16px 0 22px; }
+figure img { display: block; max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--rand); }
+
 /* Druck und PDF: heller Grund, keine Kachelfarben, Seitenumbrueche schonen. */
 @media print {
   :root { color-scheme: light; }
@@ -66,7 +69,7 @@ main.bahn footer a { color: var(--blass); }
   em, .vorspann, main.bahn footer, main.bahn footer a { color: #4a5262; }
   a { color: #1a4f9c; }
   kbd { color: #000; background: #f0f0f0; border-color: #bbb; }
-  table, .kachel { break-inside: avoid; }
+  table, .kachel, figure { break-inside: avoid; }
   th, td { border-color: #bbb; }
   th { color: #000; background: #f0f0f0; }
   .kachel { background: #f7f8fa; border-color: #ddd; }

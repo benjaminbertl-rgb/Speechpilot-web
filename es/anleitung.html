@@ -218,8 +218,11 @@ taparía al otro.</p>
   <li><b>En los ajustes:</b> pestaña <b>Macros</b> → <b>+ Nueva macro</b>, escribe
       código y texto, <b>Guardar</b>.</li>
   <li><b>Sobre la marcha:</b> selecciona texto en la web y pulsa el <b>+</b> junto al
-      botón del micrófono. SpeechPilot asigna el siguiente código libre.</li>
+      botón del micrófono. El texto ya aparece en el campo. Elige un grupo (A–Z); el
+      código de al lado, p. ej. <b>B1</b>, se asigna por orden.</li>
 </ul>
+
+<figure><img src="/bilder/anleitung/makro-speichern-es.png" alt="Guardar una macro con el más junto al botón del micrófono"></figure>
 
 <h3>Bloqueo</h3>
 <p>Para que el mismo texto no salga dos veces si te trabas, una macro usada se puede
@@ -251,8 +254,11 @@ sincronización de Chrome. A un segundo equipo llegan guardando e importando.</p
 
 <h3>La barra de macros</h3>
 <p>Si está activada en la primera pestaña, muestra por grupo de letra la última macro
-usada y se puede desplazar con el ratón. <kbd>Mayús</kbd>+clic quita un grupo de la
-vista.</p>
+usada (F65 = grupo F, macro 65) y se puede desplazar con el ratón. <b>↺</b> abre la
+selección de grupos: pulsa un grupo o «todos» y las macros usadas vuelven a estar
+libres. <kbd>Mayús</kbd>+clic quita un grupo de la vista.</p>
+
+<figure><img src="/bilder/anleitung/mikrofon-makroleiste-es.png" alt="Botón del micrófono y barra de macros"></figure>
 
 <div class="kachel">
 <p><b>Ten en cuenta:</b> algunas plataformas regulan si se pueden usar textos
@@ -262,16 +268,34 @@ responsabilidad es tuya.</p>
 
 <h2 id="barra">8. La barra <span class="stufe">Complete</span></h2>
 <p>La barra es la tira de botones del borde derecho. El <b>☰</b> junto al botón del
-micrófono la muestra y la oculta. Contiene botones de texto y tres listas
-desplegables.</p>
+micrófono la muestra y la oculta. Arriba tiene el selector de perfil, debajo tres listas
+desplegables, los botones de texto y, al final, el bloque <b>Cliente / Yo</b>.</p>
+
+<figure><img src="/bilder/anleitung/leiste-uebersicht-es.png" alt="Parte superior de la barra con selector de perfil y botones"></figure>
+
+<h3>La fila superior</h3>
+<table>
+<tr><th>Selector</th><td>cambia entre tus perfiles. La barra recuerda el último elegido en cada sitio web.</td></tr>
+<tr><th><b>+</b></th><td>crear un perfil nuevo, p. ej. para un segundo chat</td></tr>
+<tr><th><b>✎</b></th><td>cambiar el nombre del perfil actual</td></tr>
+<tr><th><b>✕</b></th><td>borrar el perfil actual con todos sus textos y vínculos</td></tr>
+<tr><th><b>⇥</b></th><td>desplazar la página para que la barra no la tape</td></tr>
+<tr><th><b>A</b></th><td>activar y desactivar el relleno automático (ver abajo)</td></tr>
+</table>
 
 <h3>Botones de texto</h3>
+<p>Cada fila tiene un botón azul (izquierda) y uno rojo (derecha), cada uno con su
+propio texto.</p>
 <ul>
-  <li><b>Poner el texto:</b> clic derecho en el botón. Un botón todavía vacío abre la
+  <li><b>Poner el texto:</b> clic derecho en el botón. Un botón todavía vacío (—) abre la
       entrada también con un clic normal.</li>
-  <li><b>Usarlo:</b> un clic; el texto va al campo vinculado o, si no hay ninguno, al
-      campo donde está el cursor.</li>
+  <li><b>Borrar el texto:</b> vacía la entrada y pulsa <b>Aceptar</b>.
+      <b>Cancelar</b> deja el texto como está.</li>
+  <li><b>Usarlo:</b> un clic; el texto se añade al final del campo vinculado. Sin
+      vínculo, la barra avisa «Ningún campo vinculado».</li>
 </ul>
+
+<figure><img src="/bilder/anleitung/leiste-text-es.png" alt="Entrada del texto de un botón"></figure>
 
 <h3>Vincular un campo</h3>
 <p>Para que un botón escriba siempre en el mismo campo:</p>
@@ -279,25 +303,64 @@ desplegables.</p>
   <li><kbd>Mayús</kbd>+clic en el botón o en la lista.</li>
   <li>Haz clic en el campo de la página. <kbd>Esc</kbd> cancela.</li>
 </ol>
-<p><kbd>Alt</kbd>+clic deshace el vínculo.</p>
-<p>Se recuerda la <b>posición</b> del campo, no su nombre: las webs cambian los
-nombres constantemente. Si la página muestra u oculta un campo, las posiciones se
-desplazan y hay que vincular de nuevo. Eso es lo que significa «el campo n.º 3 no
-existe en esta página».</p>
+<p><kbd>Alt</kbd>+clic quita el vínculo. Qué botón escribe en qué campo lo decides tú;
+los colores solo sirven de orientación. Al pasar el ratón por un botón se ve el número
+de su campo.</p>
+
+<figure><img src="/bilder/anleitung/leiste-verknuepfen-es.png" alt="Vincular un botón con un campo de la página"></figure>
+
+<p>Se guarda la <b>posición</b> del campo, no su nombre: las webs cambian los nombres
+constantemente. Si la página muestra u oculta un campo, las posiciones se desplazan y
+hay que volver a vincular. Eso significa el aviso «el campo n.º 3 no existe en esta
+página».</p>
 
 <h3>Las tres listas</h3>
 <p>Profesiones, aficiones y nombres se editan en los ajustes, en la pestaña
 <b>Barra</b>: una entrada por línea. Al guardar se quitan las líneas vacías y los
 duplicados y se ordena todo alfabéticamente. Las listas son comunes a <b>todos</b> los
 perfiles.</p>
+<p>Una entrada de la lista va al campo vinculado. La selección de profesión y afición
+se cierra sola a los pocos segundos, o al momento con un segundo clic, con
+<kbd>Esc</kbd> o con un clic en la página.</p>
 
-<h3>Perfiles</h3>
-<p>Los perfiles se crean en la propia barra, no en los ajustes. Cada perfil tiene sus
-textos y sus vínculos de campo: un juego a medida para cada web. Renombrar y borrar
-también se hacen ahí; al borrar un perfil desaparecen sus textos y vínculos.</p>
+<h3>Cliente / Yo — nombre y lugar</h3>
+<p>Al final de la barra, nombre y lugar aparecen dos veces: a la izquierda (azul) para
+el cliente, a la derecha (rojo) para ti. Vincula cada casilla una vez
+(<kbd>Mayús</kbd>+clic y luego el campo). Con el relleno automático activado, la barra
+reconoce frases como «Me llamo Max» o «Soy de Graz» (azul de los mensajes del cliente,
+rojo de los tuyos) y las escribe en campos <b>vacíos</b>. Un clic en la casilla
+escribe el valor a mano en el campo.</p>
+
+<figure><img src="/bilder/anleitung/leiste-kunde-ich-es.png" alt="Bloque Cliente / Yo con campos vinculados"></figure>
+
+<h3>Relleno automático <span class="stufe">Beta</span></h3>
+<p>Activado con <b>A</b>, la barra busca en los últimos cuatro mensajes las palabras de
+tus botones y listas y escribe las coincidencias en el campo vinculado, tanto en los
+mensajes del cliente como en los tuyos.</p>
+<ul>
+  <li><b>Requisito:</b> vincular una vez el área de chat. <kbd>Mayús</kbd>+clic en
+      <b>A</b> y luego clic en el historial del chat. Un marco azul muestra qué área se
+      usará. Después, el relleno automático se activa solo. Si aún no hay área
+      vinculada, un clic normal en <b>A</b> ya la pide.</li>
+  <li>Mejor vincularla en un chat con <b>al menos tres mensajes</b>: con menos, el marco
+      tiende a abarcar demasiado.</li>
+  <li>Las preguntas se omiten, p. ej. «¿Estás divorciado?». Nombre y lugar cuentan
+      igualmente: con «Me llamo Max, ¿y tú?» se escribe Max.</li>
+  <li>El texto existente nunca se sobrescribe: los nuevos resultados se añaden al final
+      y se omiten los repetidos.</li>
+  <li><kbd>Alt</kbd>+clic en <b>A</b> quita el vínculo del área de chat.</li>
+</ul>
+
+<figure><img src="/bilder/anleitung/leiste-chatbereich-es.png" alt="Vincular el área de chat con un marco azul"></figure>
+
+<div class="kachel">
+<p><b>Revísalo siempre:</b> el relleno automático es una ayuda, no sustituye tu
+mirada. Puede haber errores, sobre todo con jerga de chat y preguntas sin signo de
+interrogación.</p>
+</div>
 
 <h3>Espacio</h3>
-<p>El ancho de la barra se puede arrastrar. Con <b>Estrechar la página</b> la web se
+<p>El ancho de la barra se arrastra desde su borde izquierdo. Con <b>⇥</b> la web se
 aparta en vez de quedar debajo de la barra.</p>
 
 <h2 id="copia">9. Copia de seguridad</h2>
@@ -410,6 +473,8 @@ recargar la página.</p>
 <tr><th>Clic derecho en un botón de la barra</th><td>Cambiar su texto</td></tr>
 <tr><th><kbd>Mayús</kbd>+clic en un botón o lista</th><td>Vincular un campo</td></tr>
 <tr><th><kbd>Alt</kbd>+clic en un botón</th><td>Deshacer el vínculo</td></tr>
+<tr><th><kbd>Mayús</kbd>+clic en <b>A</b></th><td>Vincular el área de chat</td></tr>
+<tr><th><b>↺</b> en la barra de macros</th><td>Quitar el bloqueo de un grupo o de todos</td></tr>
 <tr><th><kbd>Mayús</kbd>+clic en la barra de macros</th><td>Ocultar un grupo</td></tr>
 <tr><th><kbd>Esc</kbd></th><td>Cancelar la vinculación</td></tr>
 <tr><th><kbd>Windows</kbd>+<kbd>.</kbd></th><td>Teclado de emojis de Windows</td></tr>

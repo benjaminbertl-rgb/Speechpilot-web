@@ -216,8 +216,11 @@ one would hide the other.</p>
   <li><b>In the settings:</b> <b>Macros</b> tab → <b>+ New macro</b>, enter code and
       text, <b>Save</b>.</li>
   <li><b>As you go:</b> select text on the website and click the <b>+</b> next to the
-      microphone button. SpeechPilot assigns the next free code.</li>
+      microphone button. The text is already in the field. Choose a group (A–Z) — the
+      code next to it, e.g. <b>B1</b>, is assigned in order.</li>
 </ul>
+
+<figure><img src="/bilder/anleitung/makro-speichern-en.png" alt="Saving a macro with the plus next to the microphone button"></figure>
 
 <h3>Locking</h3>
 <p>So the same text does not go out twice when you misspeak, a used macro can be
@@ -249,8 +252,11 @@ Chrome sync. Saving and importing is how they reach a second device.</p>
 
 <h3>The macro bar</h3>
 <p>Switched on in the first tab, it shows the most recently used macro per letter
-group and can be dragged around. <kbd>Shift</kbd>+click removes a group from the
-display.</p>
+group (F65 = group F, macro 65) and can be dragged around. <b>↺</b> opens the group
+selection: click a group or "all" and the used macros are free again.
+<kbd>Shift</kbd>+click removes a group from the display.</p>
+
+<figure><img src="/bilder/anleitung/mikrofon-makroleiste-en.png" alt="Microphone button and macro bar"></figure>
 
 <div class="kachel">
 <p><b>Please note:</b> some platforms have rules about whether and how pre-written
@@ -260,16 +266,34 @@ responsibility is yours.</p>
 
 <h2 id="bar">8. The bar <span class="stufe">Complete</span></h2>
 <p>The bar is the button strip on the right edge of the page. The <b>☰</b> next to the
-microphone button shows and hides it. It holds text buttons and three drop-down
-lists.</p>
+microphone button shows and hides it. At the top it holds the profile selector, below
+that three drop-down lists, the text buttons and, at the very bottom, the
+<b>Customer / Me</b> block.</p>
+
+<figure><img src="/bilder/anleitung/leiste-uebersicht-en.png" alt="Top of the bar with profile selector and buttons"></figure>
+
+<h3>The top row</h3>
+<table>
+<tr><th>Selector</th><td>switch between your profiles. The bar remembers the last one chosen for each website.</td></tr>
+<tr><th><b>+</b></th><td>create a new profile, e.g. for a second chat</td></tr>
+<tr><th><b>✎</b></th><td>rename the current profile</td></tr>
+<tr><th><b>✕</b></th><td>delete the current profile with all its texts and links</td></tr>
+<tr><th><b>⇥</b></th><td>indent the page so the bar doesn't cover it</td></tr>
+<tr><th><b>A</b></th><td>switch auto-fill on and off (see below)</td></tr>
+</table>
 
 <h3>Text buttons</h3>
+<p>Each row has a blue (left) and a red (right) button, each with its own text.</p>
 <ul>
-  <li><b>Setting the text:</b> right-click the button. A button that is still empty
+  <li><b>Setting the text:</b> right-click the button. A button that is still empty (—)
       opens the input on an ordinary click as well.</li>
-  <li><b>Using it:</b> click — the text goes into the linked field, or otherwise into
-      the field the cursor sits in.</li>
+  <li><b>Deleting the text:</b> clear the input and press <b>OK</b>. <b>Cancel</b>
+      leaves the text as it is.</li>
+  <li><b>Using it:</b> click — the text is appended to the linked field. Without a link
+      the bar says "No field linked".</li>
 </ul>
+
+<figure><img src="/bilder/anleitung/leiste-text-en.png" alt="Input for a button's text"></figure>
 
 <h3>Linking a field</h3>
 <p>To make a button always write into the same field:</p>
@@ -277,7 +301,12 @@ lists.</p>
   <li><kbd>Shift</kbd>+click the button or the list.</li>
   <li>Click the field on the page. <kbd>Esc</kbd> cancels.</li>
 </ol>
-<p><kbd>Alt</kbd>+click releases the link again.</p>
+<p><kbd>Alt</kbd>+click releases the link again. Which button writes into which field
+is up to you — the colours are only there to help you find your way. Hover over a
+button to see the number of its field.</p>
+
+<figure><img src="/bilder/anleitung/leiste-verknuepfen-en.png" alt="Linking a button to a field on the page"></figure>
+
 <p>What is remembered is the field's <b>position</b>, not its name — websites change
 names all the time. If the page shows or hides a field, the positions shift and the
 link has to be set again. That is what "field no. 3 does not exist on this page"
@@ -287,15 +316,49 @@ means.</p>
 <p>Occupations, hobbies and names are maintained in the settings, in the <b>Bar</b>
 tab: one entry per line. On saving, blank lines and duplicates are removed and
 everything is sorted alphabetically. The lists are shared by <b>all</b> profiles.</p>
+<p>An entry from a list goes into the linked field. The occupation and hobby choosers
+close by themselves after a few seconds, or straight away with a second click,
+<kbd>Esc</kbd> or a click on the page.</p>
 
-<h3>Profiles</h3>
-<p>Profiles are created in the bar itself, not in the settings. Each profile has its
-own texts and its own field links — one matching set per website. Renaming and
-deleting happen there too; deleting a profile removes its texts and links.</p>
+<h3>Customer / Me — name and location</h3>
+<p>At the bottom of the bar, name and location appear twice: on the left (blue) for the
+customer, on the right (red) for you. Link each box once (<kbd>Shift</kbd>+click, then
+the field). With auto-fill on, the bar recognises sentences like "My name is Max" or
+"I'm from Graz" — blue from the customer's messages, red from your own — and fills
+them into <b>empty</b> fields. Clicking a box writes its value into the field by
+hand.</p>
+
+<figure><img src="/bilder/anleitung/leiste-kunde-ich-en.png" alt="Customer / Me block with linked fields"></figure>
+
+<h3>Auto-fill <span class="stufe">Beta</span></h3>
+<p>Switched on with <b>A</b>, the bar scans the last four messages for the words on
+your buttons and in the lists and enters matches into the linked field — for the
+customer's messages and your own.</p>
+<ul>
+  <li><b>Requirement:</b> link the chat area once. <kbd>Shift</kbd>+click <b>A</b>,
+      then click the chat history. A blue frame shows which area will be used.
+      Auto-fill then switches on by itself. If no area is linked yet, a plain click on
+      <b>A</b> asks for it.</li>
+  <li>Best linked in a chat with <b>at least three messages</b> — with fewer, the frame
+      tends to grab too much.</li>
+  <li>Questions are skipped, e.g. "Are you divorced?". Name and location still count:
+      "My name is Max, and you?" enters Max.</li>
+  <li>Existing text is never overwritten — new matches are appended, duplicates
+      skipped.</li>
+  <li><kbd>Alt</kbd>+click <b>A</b> releases the chat area link.</li>
+</ul>
+
+<figure><img src="/bilder/anleitung/leiste-chatbereich-en.png" alt="Linking the chat area with a blue frame"></figure>
+
+<div class="kachel">
+<p><b>Always double-check:</b> auto-fill is a help, not a replacement for your own
+eyes. Mistakes are possible, especially with chat slang and questions without a
+question mark.</p>
+</div>
 
 <h3>Space</h3>
-<p>The width of the bar can be dragged. <b>Make the page narrower</b> pushes the
-website aside instead of letting the bar sit on top of it.</p>
+<p>The width of the bar can be dragged at its left edge. <b>⇥</b> pushes the website
+aside instead of letting the bar sit on top of it.</p>
 
 <h2 id="backup">9. Backup</h2>
 <p>In the first tab, <b>export</b> writes everything into one file: emoji,
@@ -405,6 +468,8 @@ reload the page.</p>
 <tr><th>Right-click a bar button</th><td>Change its text</td></tr>
 <tr><th><kbd>Shift</kbd>+click a button or list</th><td>Link a field</td></tr>
 <tr><th><kbd>Alt</kbd>+click a button</th><td>Release the link</td></tr>
+<tr><th><kbd>Shift</kbd>+click on <b>A</b></th><td>Link the chat area</td></tr>
+<tr><th><b>↺</b> in the macro bar</th><td>Lift the locks of one group or all</td></tr>
 <tr><th><kbd>Shift</kbd>+click in the macro bar</th><td>Hide a group</td></tr>
 <tr><th><kbd>Esc</kbd></th><td>Cancel linking</td></tr>
 <tr><th><kbd>Windows</kbd>+<kbd>.</kbd></th><td>Windows emoji keyboard</td></tr>
