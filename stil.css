@@ -61,3 +61,7 @@ figure.schmal img{max-width:360px;margin:0 auto}
 .aktion-klein{font-size:14px;color:var(--blass)}
 .aktion-code{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--hell);border:1px dashed rgba(74,222,128,.6);border-radius:6px;padding:1px 7px;letter-spacing:.06em;white-space:nowrap}
 @media (max-width:480px){.aktion{padding:14px 15px;gap:12px}.aktion-baum{width:24px;height:28px}}
+
+/* Handy: Navigation umbrechen statt seitlich ueberstehen */
+nav{display:flex;flex-wrap:wrap;align-items:center;row-gap:6px;min-width:0}
+@media (max-width:600px){nav a{margin-left:0;margin-right:16px}.sprachen{margin-left:0;padding-left:0;border-left:0}.sprachen a{margin-right:0}}
