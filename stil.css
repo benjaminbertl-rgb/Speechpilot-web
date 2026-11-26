@@ -44,3 +44,20 @@ figure{margin:20px 0}
 figure img{display:block;width:100%;height:auto;border:1px solid var(--rand);border-radius:12px}
 figcaption{color:var(--blass);font-size:14px;margin-top:8px}
 figure.schmal img{max-width:360px;margin:0 auto}
+
+/* Weihnachtsaktion XMAS26 – ohne JS und ausserhalb 01.12.–06.01. unsichtbar (aktion.js) */
+.aktion,.xmas{display:none}
+.xmas-an .aktion{display:flex;gap:16px;align-items:flex-start;background:rgba(34,197,94,.08);border:1px solid rgba(34,197,94,.35);border-radius:12px;padding:16px 20px;margin:26px 0 0}
+.xmas-an .xmas{display:inline}
+.xmas-an .xmas-alt{text-decoration:line-through;color:var(--blass);font-weight:400}
+.aktion-baum{flex:none;color:#4ade80;margin-top:2px}
+.aktion p{margin:0 0 6px}
+.aktion p:last-child{margin:0}
+.aktion-titel{color:var(--hell);font-weight:600;font-size:17px}
+.aktion a{color:var(--hell);text-decoration:none;border-bottom:1px solid rgba(74,222,128,.5)}
+.aktion a:hover{border-bottom-color:#4ade80}
+.aktion strong{color:#86efac}
+.aktion s{color:var(--blass)}
+.aktion-klein{font-size:14px;color:var(--blass)}
+.aktion-code{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--hell);border:1px dashed rgba(74,222,128,.6);border-radius:6px;padding:1px 7px;letter-spacing:.06em;white-space:nowrap}
+@media (max-width:480px){.aktion{padding:14px 15px;gap:12px}.aktion-baum{width:24px;height:28px}}
