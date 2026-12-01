@@ -4,9 +4,9 @@
 
 :root {
   color-scheme: dark;
-  --grund: #1F2A30; --platte: #172025; --schrift: #C9D5D4;
-  --hell: #E9F0EF; --blass: #9AABAF; --rand: #33424A;
-  --akzent: #7CC3BA;
+  --grund: #0b1120; --platte: #131c30; --schrift: #c3cee1;
+  --hell: #f2f6fc; --blass: #8fa0bd; --rand: rgba(255,255,255,.12);
+  --akzent: oklch(0.76 0.11 250);
 }
 * { box-sizing: border-box; }
 body {

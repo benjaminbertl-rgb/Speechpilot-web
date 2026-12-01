@@ -1,6 +1,6 @@
-/* Liofree-Stil (Farben, Schrift, Knoepfe wie liofree.com) */
+/* Layout, Schrift, Knoepfe wie liofree.com; Farben wie die App (Ben 01.12.) */
 @font-face{font-family:"Onest";src:url("/fonts/onest.woff2") format("woff2");font-weight:300 700;font-display:swap}
-:root{--grund:#1F2A30;--platte:#172025;--schrift:#C9D5D4;--hell:#E9F0EF;--blass:#9AABAF;--rand:#33424A;--akzent:#4E9C94;--akzent-hell:#7CC3BA;color-scheme:dark}
+:root{--grund:#0b1120;--platte:#131c30;--schrift:#c3cee1;--hell:#f2f6fc;--blass:#8fa0bd;--rand:rgba(255,255,255,.12);--akzent:oklch(0.62 0.15 250);--akzent-hell:oklch(0.76 0.11 250);color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--grund);color:var(--schrift);font:400 1.0625rem/1.65 "Onest",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 .bahn{max-width:780px;margin:0 auto;padding:0 clamp(16px,5vw,24px)}
@@ -36,8 +36,8 @@ code{color:var(--akzent-hell)}
 pre{background:var(--platte);border:1px solid var(--rand);border-radius:10px;padding:14px;overflow-x:auto}
 .vorspann{font-size:clamp(1.1rem,1.6vw,1.25rem);color:var(--schrift);max-width:38rem;margin-bottom:28px}
 .kachel{background:var(--platte);border:1px solid var(--rand);border-radius:14px;padding:22px 24px;margin:18px 0}
-.knopf{display:inline-block;background:var(--akzent);color:var(--platte);text-decoration:none;padding:12px 22px;border-radius:999px;font-weight:600;border:1px solid var(--akzent);transition:background .15s}
-.knopf:hover{background:var(--akzent-hell);border-color:var(--akzent-hell);color:var(--platte)}
+.knopf{display:inline-block;background:var(--akzent);color:#fff;text-decoration:none;padding:12px 22px;border-radius:999px;font-weight:600;border:1px solid var(--akzent);transition:background .15s}
+.knopf:hover{background:var(--akzent-hell);border-color:var(--akzent-hell);color:#fff}
 .luecke{height:40px}
 footer{border-top:1px solid var(--rand);background:var(--platte);margin-top:80px;padding:32px 0;color:var(--blass);font-size:.92rem}
 footer a{color:var(--blass)}
@@ -52,18 +52,19 @@ figure.schmal img{max-width:360px;margin:0 auto}
 
 /* Weihnachtsaktion XMAS26 – ohne JS und ausserhalb 01.12.–06.01. unsichtbar (aktion.js) */
 .aktion,.xmas{display:none}
-.xmas-an .aktion{display:flex;gap:16px;align-items:flex-start;background:rgba(78,156,148,.12);border:1px solid rgba(124,195,186,.45);border-radius:14px;padding:18px 22px;margin:26px 0 0}
+.xmas-an .aktion{display:flex;gap:16px;align-items:flex-start;background:rgba(34,197,94,.08);border:1px solid rgba(34,197,94,.35);border-radius:14px;padding:18px 22px;margin:26px 0 0}
 .xmas-an .xmas{display:inline}
 .xmas-an .xmas-alt{text-decoration:line-through;color:var(--blass);font-weight:400}
-.aktion-baum{flex:none;color:var(--akzent-hell);margin-top:2px}
+.aktion-baum{flex:none;color:#4ade80;margin-top:2px}
 .aktion p{margin:0 0 6px}
 .aktion p:last-child{margin:0}
 .aktion-titel{color:var(--hell);font-weight:600;font-size:17px}
-.aktion a{color:var(--hell);text-decoration:none;border-bottom:1px solid rgba(124,195,186,.5)}
-.aktion a:hover{border-bottom-color:var(--akzent-hell)}
-.aktion strong{color:var(--akzent-hell)}
+.aktion a{color:var(--hell);text-decoration:none;border-bottom:1px solid rgba(74,222,128,.5)}
+.aktion a:hover{border-bottom-color:#4ade80}
+.aktion strong{color:#86efac}
 .aktion s{color:var(--blass)}
 .aktion-klein{font-size:14px;color:var(--blass)}
-.aktion-code{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--hell);border:1px dashed rgba(124,195,186,.6);border-radius:6px;padding:1px 7px;letter-spacing:.06em;white-space:nowrap}
+.aktion-code{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--hell);border:1px dashed rgba(74,222,128,.6);border-radius:6px;padding:1px 7px;letter-spacing:.06em;white-space:nowrap}
 @media (max-width:480px){.aktion{padding:14px 15px;gap:12px}.aktion-baum{width:24px;height:28px}}
 
+@media (max-width:480px){.knopf + span{display:block;margin-top:10px}}
