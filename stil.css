@@ -38,6 +38,7 @@ pre{background:var(--platte);border:1px solid var(--rand);border-radius:10px;pad
 .kachel{background:var(--platte);border:1px solid var(--rand);border-radius:14px;padding:22px 24px;margin:18px 0}
 .knopf{display:inline-block;background:var(--akzent);color:#fff;text-decoration:none;padding:12px 22px;border-radius:999px;font-weight:600;border:1px solid var(--akzent);transition:background .15s}
 .knopf:hover{background:var(--akzent-hell);border-color:var(--akzent-hell);color:#fff}
+.kaufen .knopf{margin:0 8px 8px 0}
 .luecke{height:40px}
 footer{border-top:1px solid var(--rand);background:var(--platte);margin-top:80px;padding:32px 0;color:var(--blass);font-size:.92rem}
 footer a{color:var(--blass)}
