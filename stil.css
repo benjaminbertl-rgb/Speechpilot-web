@@ -215,6 +215,6 @@ footer a{color:#e9eff7}
   th,td{padding:10px 12px}
   .karte b,.karte dl{padding-inline:10px}
 }
-@media (max-width:480px){.inhaltsseite > table :is(th,td){padding-inline:0 12px;overflow-wrap:anywhere}.inhaltsseite > table :is(td,th):last-child{padding-right:0}.inhaltsseite > table kbd{white-space:normal}}
+@media (max-width:480px){.inhaltsseite > table :is(th,td){padding-inline:0 12px;overflow-wrap:anywhere}.inhaltsseite > table th:first-child{overflow-wrap:break-word;hyphens:auto}.inhaltsseite > table :is(td,th):last-child{padding-right:0}.inhaltsseite > table kbd{white-space:normal}}
 @media (max-width:359px){header .bahn{gap:4px}.marke{font-size:1.05rem;gap:6px}.menue-knopf{padding:0 11px}.sprachen a{min-width:29px}}
 @media print{header,footer,.pegel{display:none}.kopf{background:none;padding:0 0 12pt}.kopf h1,.kopf p{color:#000}}

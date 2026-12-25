@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Anleitung — SpeechPilot</title>
-<meta name="description" content="Vollständige Anleitung zu SpeechPilot: Diktieren, Ersetzungen, Emojis, Makros, Leiste und Lizenz.">
+<meta name="description" content="Vollständige Anleitung zu SpeechPilot: Diktieren, Ersetzungen, Emojis, Vorlagen, Leiste und Lizenz.">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="128x128" href="/icon-128.png">
 <link rel="apple-touch-icon" href="/icon-128.png">
@@ -30,7 +30,7 @@
 <h1>SpeechPilot — Anleitung</h1>
 <p class="vorspann">Diktieren statt Tippen: Der gesprochene Text landet in dem
 Eingabefeld, in dem der Cursor steht. Diese Anleitung beschreibt alles, was die
-Erweiterung kann — vom ersten Klick bis zu Makros, Leiste und Lizenz.</p>
+Erweiterung kann — vom ersten Klick bis zu Vorlagen, Leiste und Lizenz.</p>
 </div></div><div class="pegel" aria-hidden="true"></div>
 <div class="bahn inhaltsseite">
 
@@ -41,7 +41,7 @@ Erweiterung kann — vom ersten Klick bis zu Makros, Leiste und Lizenz.</p>
   <li><a href="#einstellungen">Einstellungen</a></li>
   <li><a href="#ersetzungen">Ersetzungen</a></li>
   <li><a href="#emojis">Emojis</a></li>
-  <li><a href="#makros">Makros</a></li>
+  <li><a href="#makros">Vorlagen</a></li>
   <li><a href="#leiste">Leiste</a></li>
   <li><a href="#sicherung">Sicherung</a></li>
   <li><a href="#lizenz">Lizenz</a></li>
@@ -80,8 +80,8 @@ klicken und SpeechPilot mit der Stecknadel anheften.</p>
 
 <h3>Einstellungen öffnen</h3>
 <p>Rechtsklick auf das SpeechPilot-Symbol → <b>Optionen</b>. Dort liegen alle
-Reiter: Einstellungen, Makros, Emojis, Ersetzungen, Leiste, Lizenz und diese
-Hilfe.</p>
+Reiter: SpeechPilot (die Einstellungen), Vorlagen, Emojis, Ersetzungen, Leiste,
+Nachrichtenzähler, Lizenz und diese Hilfe.</p>
 
 <h2 id="diktieren">2. Diktieren</h2>
 
@@ -152,18 +152,24 @@ nach <b>(</b> und einem Zeilenumbruch ebenfalls nicht.</p>
         Erkennung nichts zu tun.</td></tr>
 <tr><td>Sprache der Erkennung</td>
     <td>In welcher Sprache du sprichst. Zur Wahl stehen 69 Sprachen in 119 regionalen Varianten. Gesprochene Satzzeichen gibt es auf Deutsch, Englisch, Spanisch, Französisch, Italienisch, Niederländisch, Polnisch, Portugiesisch, Rumänisch, Türkisch, Russisch, Ukrainisch und Filipino. Der
-        Wechsel greift beim nächsten Einschalten des Mikrofons, nicht mitten im
-        Satz.</td></tr>
+        Wechsel gilt sofort, auch bei laufendem Diktat.</td></tr>
+<tr><td>Mikrofon</td>
+    <td>Welches Mikrofon SpeechPilot benutzt. Vorgabe ist das Standard-Mikrofon.</td></tr>
+<tr><td>Mikrofon folgt dem aktiven Tab</td>
+    <td>Beim Tab- oder Fensterwechsel hört SpeechPilot dort weiter, wenn es dort schon
+        läuft.</td></tr>
+<tr><td>Fremdsprachenfilter</td>
+    <td>Verwirft Sätze in einer anderen Sprache, z. B. Musik im Hintergrund.</td></tr>
 <tr><td>ß durch ss ersetzen</td>
-    <td>Schweizer Schreibweise. Gilt auch für Makros und die Texte der Leiste.</td></tr>
+    <td>Schweizer Schreibweise. Gilt auch für Vorlagen und die Texte der Leiste.</td></tr>
 <tr><td>Nach einem Smiley groß weiterschreiben</td>
     <td>Ein Smiley steht meist am Satzende. Abschalten, wenn du Smileys oft mitten im
         Satz benutzt.</td></tr>
 <tr><td>Mikrofon-Knopf auf der Seite anzeigen</td>
     <td>Ausgeblendet läuft alles über das Symbol in der Chrome-Leiste oder das
         Tastenkürzel.</td></tr>
-<tr><td>Makroleiste auf der Seite anzeigen</td>
-    <td>Zeigt je Buchstabengruppe das zuletzt benutzte Makro. Die Leiste lässt sich
+<tr><td>Vorlagenleiste auf der Seite anzeigen</td>
+    <td>Zeigt je Buchstabengruppe die zuletzt benutzte Vorlage. Die Leiste lässt sich
         verschieben.</td></tr>
 <tr><td>Tastenkürzel</td>
     <td>Vorgabe ist <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>Y</kbd>. Chrome vergibt
@@ -212,8 +218,8 @@ Umlaute und Groß-/Kleinschreibung spielen wie bei den Ersetzungen keine Rolle.<
 <p>Ob nach einem Smiley groß weitergeschrieben wird, stellst du im ersten Reiter
 ein.</p>
 
-<h2 id="makros">7. Makros <span class="stufe">Complete</span></h2>
-<p>Makros sind gespeicherte Texte, die auf ein kurzes Kürzel hören: Kürzel sagen,
+<h2 id="makros">7. Vorlagen <span class="stufe">Complete</span></h2>
+<p>Vorlagen sind gespeicherte Texte, die auf ein kurzes Kürzel hören: Kürzel sagen,
 ganzer Text erscheint.</p>
 
 <h3>Kürzel</h3>
@@ -226,55 +232,59 @@ verdeckt eines das andere.</p>
 
 <h3>Anlegen</h3>
 <ul>
-  <li><b>In den Einstellungen:</b> Reiter <b>Makros</b> → <b>+ Neues Makro</b>,
+  <li><b>In den Einstellungen:</b> Reiter <b>Vorlagen</b> → <b>+ Neue Vorlage</b>,
       Kürzel und Text eintragen, <b>Speichern</b>.</li>
   <li><b>Unterwegs:</b> Text auf der Website markieren und auf das <b>+</b> am
       Mikrofon-Knopf klicken. Der Text steht schon im Feld. Gruppe (A–Z) wählen —
       das Kürzel daneben, etwa <b>B1</b>, vergibt SpeechPilot der Reihe nach.</li>
+  <li><b>Viele auf einmal:</b> <b>Liste einfügen</b> übernimmt eine Liste aus OneNote,
+      Word oder Ähnlichem, eine Vorlage pro Zeile. Nummern fallen weg, die Vorlagen
+      heißen danach Buchstabe + 1, 2, 3 …</li>
 </ul>
 
-<figure><a href="/bilder/anleitung/makro-speichern.webp"><img src="/bilder/anleitung/makro-speichern.webp" alt="Makro über das Plus am Mikrofon-Knopf speichern" width="1080" height="520" loading="lazy"></a></figure>
+<figure><a href="/bilder/anleitung/makro-speichern.webp"><img src="/bilder/anleitung/makro-speichern.webp" alt="Vorlage über das Plus am Mikrofon-Knopf speichern" width="1080" height="520" loading="lazy"></a></figure>
 
 <h3>Sperren</h3>
 <p>Damit derselbe Text nicht zweimal rausgeht, wenn man sich verspricht, lässt sich
-ein benutztes Makro sperren: <em>aus</em>, 1, 5 oder 15 Minuten, 1 oder 8 Stunden,
-oder <em>bis zum Rücksetzen</em>. Die Zeitstufen geben das Makro von selbst wieder
-frei; bei „bis zum Rücksetzen“ bleibt es zu, bis du es über <b>Sperren aufheben</b>
-freigibst — wahlweise eine Buchstabengruppe oder alle. Die Zählung, wie oft ein Makro
+eine benutzte Vorlage sperren: <em>aus</em>, 1, 5 oder 15 Minuten, 1 oder 8 Stunden,
+oder <em>bis zum Rücksetzen</em>. Die Zeitstufen geben die Vorlage von selbst wieder
+frei; bei „bis zum Rücksetzen“ bleibt sie zu, bis du sie über <b>Sperren aufheben</b>
+freigibst — wahlweise eine Buchstabengruppe oder alle. Die Zählung, wie oft eine Vorlage
 benutzt wurde, bleibt dabei erhalten.</p>
 
 <h3>Die Liste im Griff behalten</h3>
 <ul>
   <li><b>Suchen</b> und <b>Anfangsbuchstabe</b> filtern die Anzeige, lange Listen
       werden auf Seiten verteilt.</li>
-  <li><b>Doppelte finden</b> zeigt Makros mit gleichem Text.</li>
+  <li><b>Doppelte finden</b> zeigt Vorlagen mit gleichem Text.</li>
   <li><b>Angezeigte löschen</b> entfernt genau das, was gerade gefiltert zu sehen ist
       — das lässt sich nicht rückgängig machen.</li>
 </ul>
 
 <h3>Sichern und einspielen</h3>
-<p><b>Makros sichern</b> und <b>Makros einspielen</b> arbeiten nur mit den Makros,
+<p><b>Vorlagen sichern</b> und <b>Vorlagen einspielen</b> arbeiten nur mit den Vorlagen,
 getrennt von der allgemeinen Sicherung. Beim Einspielen fragt SpeechPilot, was
 passieren soll:</p>
 <table>
 <tr><th>Alles ersetzen</th><td>Der vorhandene Bestand wird verworfen.</td></tr>
 <tr><th>Hinzufügen</th><td>Die Datei kommt zum Bestand dazu.</td></tr>
 <tr><th>Hinzufügen ohne Textdubletten</th>
-    <td>Wie oben, aber Makros mit einem Text, den es schon gibt, bleiben außen
+    <td>Wie oben, aber Vorlagen mit einem Text, den es schon gibt, bleiben außen
         vor.</td></tr>
 </table>
-<p>Makros liegen aus Platzgründen nur auf diesem Rechner und wandern nicht über die
+<p><b>Als CSV (Excel) sichern</b> schreibt die Vorlagen in eine Tabelle für Excel.</p>
+<p>Vorlagen liegen aus Platzgründen nur auf diesem Rechner und wandern nicht über die
 Chrome-Synchronisierung mit. Auf ein zweites Gerät kommen sie über Sichern und
 Einspielen.</p>
 
-<h3>Makroleiste</h3>
-<p>Ist sie im ersten Reiter eingeschaltet, zeigt sie je Buchstabengruppe das zuletzt
-benutzte Makro (F65 = Gruppe F, Makro 65) und lässt sich mit der Maus verschieben.
+<h3>Vorlagenleiste</h3>
+<p>Ist sie im ersten Reiter eingeschaltet, zeigt sie je Buchstabengruppe die zuletzt
+benutzte Vorlage (F65 = Gruppe F, Vorlage 65) und lässt sich mit der Maus verschieben.
 <b>↺</b> öffnet die Auswahl der Gruppen: eine Gruppe oder „alle“ anklicken, dann sind
-die benutzten Makros wieder frei. <kbd>Shift</kbd>+Klick entfernt eine Gruppe aus der
+die benutzten Vorlagen wieder frei. <kbd>Shift</kbd>+Klick entfernt eine Gruppe aus der
 Anzeige.</p>
 
-<figure><a href="/bilder/anleitung/mikrofon-makroleiste.webp"><img src="/bilder/anleitung/mikrofon-makroleiste.webp" alt="Mikrofon-Knopf und Makroleiste" width="800" height="370" loading="lazy"></a></figure>
+<figure><a href="/bilder/anleitung/mikrofon-makroleiste.webp"><img src="/bilder/anleitung/mikrofon-makroleiste.webp" alt="Mikrofon-Knopf und Vorlagenleiste" width="800" height="370" loading="lazy"></a></figure>
 
 <div class="kachel">
 <p><b>Bitte beachten:</b> Manche Plattformen machen Vorgaben dazu, ob und wie
@@ -283,7 +293,7 @@ arbeitest, und richte dich danach — die Verantwortung dafür liegt bei dir.</p
 </div>
 
 <h2 id="leiste">8. Leiste <span class="stufe">Complete</span></h2>
-<p>Die Leiste ist die Knopfleiste am rechten Seitenrand. Das <b>☰</b> am
+<p>Die Leiste ist die Knopfleiste am Seitenrand, zuerst rechts; <b>⇄</b> wechselt die Seite. Das <b>☰</b> am
 Mikrofon-Knopf blendet sie ein und aus. Sie enthält oben die Profilauswahl, darunter
 drei Auswahllisten, die Textknöpfe und ganz unten den Block <b>Kunde / Ich</b>.</p>
 
@@ -295,8 +305,13 @@ drei Auswahllisten, die Textknöpfe und ganz unten den Block <b>Kunde / Ich</b>.
 <tr><th><b>+</b></th><td>neues Profil anlegen, z. B. für einen zweiten Chat</td></tr>
 <tr><th><b>✎</b></th><td>aktuelles Profil umbenennen</td></tr>
 <tr><th><b>✕</b></th><td>aktuelles Profil mit allen Texten und Verknüpfungen löschen</td></tr>
+<tr><th><b>⌫</b></th><td>Leiste leeren: alle Knopftexte und Verknüpfungen dieses Profils löschen, das Profil selbst bleibt</td></tr>
 <tr><th><b>⇥</b></th><td>Seite einrücken, damit die Leiste nichts verdeckt</td></tr>
+<tr><th><b>⇄</b></th><td>Leiste nach links oder rechts legen, gilt für diese Website</td></tr>
 <tr><th><b>A</b></th><td>Auto-Eintragen ein und aus (siehe unten)</td></tr>
+<tr><th><b>#</b></th><td>Nachrichten dieses Profils zählen, ein und aus, z. B. aus bei Aufträgen, die nicht nach Nachrichten bezahlt werden</td></tr>
+<tr><th><b>⧉</b></th><td>Knopftexte aus einem anderen Profil übernehmen, ohne Verknüpfungen. Die bisherigen Texte werden ersetzt.</td></tr>
+<tr><th>Kompakte Profilpflege</th><td>Karten „Kunde“ und „Profil“ für dieses Leisten-Profil ein- und ausschalten; Auto-Eintragen läuft weiter. Der Knopf erscheint, wenn der Chat verknüpft ist oder die Seite passende Felder hat. <kbd>Shift</kbd>+Klick zeigt der Erweiterung, wo Kunde und Profil auf der Seite stehen, <kbd>Alt</kbd>+Klick löst das wieder.</td></tr>
 </table>
 
 <h3>Textknöpfe</h3>
@@ -331,10 +346,11 @@ Positionen, und die Verknüpfung muss neu gesetzt werden. Genau das steckt hinte
 Meldung „Feld Nr. 3 gibt es auf dieser Seite nicht“.</p>
 
 <h3>Die drei Listen</h3>
-<p>Berufe, Hobbys und Namen pflegst du in den Einstellungen im Reiter <b>Leiste</b>:
-ein Eintrag pro Zeile. Beim Speichern werden Leerzeilen und Doppelte entfernt und
+<p>Die Listen, zum Beispiel für Berufe, Hobbys und Namen, pflegst du in den
+Einstellungen im Reiter <b>Leiste</b>: ein Eintrag pro Zeile. Sie heißen zuerst
+„Liste 1“ bis „Liste 3“; die Beschriftung darüber kannst du überschreiben. Beim Speichern werden Leerzeilen und Doppelte entfernt und
 alles alphabetisch sortiert. Die Listen gelten für <b>alle</b> Profile gemeinsam.</p>
-<p>Ein Eintrag aus der Liste geht ins verknüpfte Feld. Die Auswahl bei Beruf und Hobby
+<p>Ein Eintrag aus der Liste geht ins verknüpfte Feld. Die Auswahl bei Liste 1 und 2
 schließt nach ein paar Sekunden von selbst, sofort mit einem zweiten Klick, mit
 <kbd>Esc</kbd> oder mit einem Klick in die Seite.</p>
 
@@ -376,15 +392,15 @@ Fragezeichen.</p>
 </div>
 
 <h3>Platz</h3>
-<p>Die Breite der Leiste lässt sich am linken Rand ziehen. Mit <b>⇥</b> rückt die
+<p>Die Breite der Leiste lässt sich an ihrem inneren Rand ziehen. Mit <b>⇥</b> rückt die
 Website zur Seite, statt dass die Leiste über ihr liegt.</p>
 
 <h2 id="sicherung">9. Sicherung</h2>
 <p>Im ersten Reiter sichert <b>exportieren</b> alles in eine Datei: Emojis,
-Ersetzungen, Makros, die Leiste samt Profilen und alle Einstellungen.</p>
+Ersetzungen, Vorlagen, die Leiste samt Profilen und alle Einstellungen.</p>
 <p><b>importieren</b> ersetzt den gesamten Bestand — es wird vorher gefragt. Wer nur
-Makros übertragen will, nimmt den eigenen Weg im Reiter Makros; erkennt SpeechPilot
-beim Import eine reine Makro-Datei, weist es darauf hin, statt alles zu löschen.</p>
+Vorlagen übertragen will, nimmt den eigenen Weg im Reiter Vorlagen; erkennt SpeechPilot
+beim Import eine reine Vorlagen-Datei, weist es darauf hin, statt alles zu löschen.</p>
 <p>Lege vor größeren Änderungen eine Sicherung an. Sie ist auch der Weg auf einen
 zweiten Rechner.</p>
 
@@ -397,7 +413,7 @@ dabei — auch ohne Lizenz.</p>
 <tr><td>Kostenlose Fassung</td>
     <td>Diktat, eingebaute Satzzeichen, Groß-/Kleinschreibung.</td></tr>
 <tr><td>Standard</td><td>Dazu eigene Ersetzungen und eigene Emoji-Wörter.</td></tr>
-<tr><td>Complete</td><td>Dazu Makros und die Leiste auf der Seite.</td></tr>
+<tr><td>Complete</td><td>Dazu Vorlagen und die Leiste auf der Seite.</td></tr>
 </table>
 
 <h3>Freischalten</h3>
@@ -417,7 +433,7 @@ derselbe Schlüssel auf einem anderen Rechner eintragen. War der Server dabei ni
 erreichbar, wird der Platz bei der nächsten Gelegenheit frei.</p>
 
 <h3>Was mit gesperrten Inhalten passiert</h3>
-<p>Nichts geht verloren. Makros und Leistentexte bleiben gespeichert, werden ohne
+<p>Nichts geht verloren. Vorlagen und Leistentexte bleiben gespeichert, werden ohne
 passende Stufe nur nicht eingesetzt. Nach dem Freischalten sind sie sofort wieder da
 — ohne die Seite neu zu laden.</p>
 
@@ -430,7 +446,7 @@ passende Stufe nur nicht eingesetzt. Nach dem Freischalten sind sie sofort wiede
       was in ihr Eingabefeld geschrieben wird.</li>
   <li>SpeechPilot speichert weder Aufnahme noch erkannten Text.</li>
   <li>Einstellungen, Ersetzungen und Emojis liegen in der Chrome-Synchronisierung,
-      Makros nur lokal auf diesem Gerät.</li>
+      Vorlagen nur lokal auf diesem Gerät.</li>
   <li>Kein Konto, keine Anmeldung. Nach außen geht nur die Lizenzprüfung, höchstens
       einmal am Tag.</li>
 </ul>
@@ -460,9 +476,9 @@ passende Stufe nur nicht eingesetzt. Nach dem Freischalten sind sie sofort wiede
 <tr><td>Enter sendet nicht</td>
     <td>Es war noch Text in Arbeit; dieses Enter hat ihn festgeschrieben. Das nächste
         sendet.</td></tr>
-<tr><td>Ein Makro kommt nicht</td>
-    <td>Es ist gesperrt („wurde schon benutzt“) — <b>Sperren aufheben</b> im Reiter
-        Makros. Oder die Erkennung hat das Kürzel anders geschrieben: Text im Feld
+<tr><td>Eine Vorlage kommt nicht</td>
+    <td>Sie ist gesperrt („wurde schon benutzt“) — <b>Sperren aufheben</b> im Reiter
+        Vorlagen. Oder die Erkennung hat das Kürzel anders geschrieben: Text im Feld
         ansehen und gegebenenfalls ein zweites Kürzel anlegen.</td></tr>
 <tr><td>Ein Knopf der Leiste trifft daneben</td>
     <td>Die Seite hat ein Feld ein- oder ausgeblendet, dadurch stimmt die Position
@@ -486,14 +502,14 @@ passende Stufe nur nicht eingesetzt. Nach dem Freischalten sind sie sofort wiede
     <td>Diktat ein- und ausschalten (in Chrome änderbar)</td></tr>
 <tr><th>Klick auf das Symbol</th><td>SpeechPilot auf diesem Tab ein-/ausblenden</td></tr>
 <tr><th>Klick auf den Mikrofon-Knopf</th><td>Mikrofon an und aus</td></tr>
-<tr><th><b>+</b> am Mikrofon-Knopf</th><td>Markierten Text als Makro speichern</td></tr>
+<tr><th><b>+</b> am Mikrofon-Knopf</th><td>Markierten Text als Vorlage speichern</td></tr>
 <tr><th><b>☰</b> am Mikrofon-Knopf</th><td>Leiste ein- und ausblenden</td></tr>
 <tr><th>Rechtsklick auf einen Leistenknopf</th><td>Text ändern</td></tr>
 <tr><th><kbd>Shift</kbd>+Klick auf Knopf oder Liste</th><td>Feld verknüpfen</td></tr>
 <tr><th><kbd>Alt</kbd>+Klick auf einen Knopf</th><td>Verknüpfung lösen</td></tr>
 <tr><th><kbd>Shift</kbd>+Klick auf <b>A</b></th><td>Chat-Bereich verknüpfen</td></tr>
-<tr><th><b>↺</b> in der Makroleiste</th><td>Sperren einer Gruppe oder aller aufheben</td></tr>
-<tr><th><kbd>Shift</kbd>+Klick in der Makroleiste</th><td>Gruppe ausblenden</td></tr>
+<tr><th><b>↺</b> in der Vorlagenleiste</th><td>Sperren einer Gruppe oder aller aufheben</td></tr>
+<tr><th><kbd>Shift</kbd>+Klick in der Vorlagenleiste</th><td>Gruppe ausblenden</td></tr>
 <tr><th><kbd>Esc</kbd></th><td>Verknüpfen abbrechen</td></tr>
 <tr><th><kbd>Windows</kbd>+<kbd>.</kbd></th><td>Emoji-Tastatur von Windows</td></tr>
 </table>

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SpeechPilot Manual – Voice Dictation and Macros in Chrome</title>
-<meta name="description" content="The complete SpeechPilot manual: dictating, replacements, emoji, macros, the bar and licences.">
+<title>SpeechPilot Manual – Voice Dictation and Templates in Chrome</title>
+<meta name="description" content="The complete SpeechPilot manual: dictating, replacements, emoji, templates, the bar and licences.">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="128x128" href="/icon-128.png">
 <link rel="apple-touch-icon" href="/icon-128.png">
@@ -30,7 +30,7 @@
 <h1>SpeechPilot — Manual</h1>
 <p class="vorspann">Dictate instead of typing: what you say goes into the field the
 cursor sits in. This manual covers everything the extension does — from the first
-click to macros, the bar and licences.</p>
+click to templates, the bar and licences.</p>
 </div></div><div class="pegel" aria-hidden="true"></div>
 <div class="bahn inhaltsseite">
 
@@ -41,7 +41,7 @@ click to macros, the bar and licences.</p>
   <li><a href="#settings">Settings</a></li>
   <li><a href="#replacements">Replacements</a></li>
   <li><a href="#emoji">Emoji</a></li>
-  <li><a href="#macros">Macros</a></li>
+  <li><a href="#macros">Templates</a></li>
   <li><a href="#bar">The bar</a></li>
   <li><a href="#backup">Backup</a></li>
   <li><a href="#licence">Licence</a></li>
@@ -79,7 +79,8 @@ pin SpeechPilot.</p>
 
 <h3>Opening the settings</h3>
 <p>Right-click the SpeechPilot icon → <b>Options</b>. That is where all the tabs live:
-settings, macros, emoji, replacements, bar, licence and this help.</p>
+SpeechPilot (the settings), templates, emoji, replacements, bar, message counter, licence
+and this help.</p>
 
 <h2 id="dictating">2. Dictating</h2>
 
@@ -149,18 +150,25 @@ in every tier, including the free version.</p>
         English, Spanish, or "same as the browser". Takes effect at once and has
         nothing to do with recognition.</td></tr>
 <tr><td>Recognition language</td>
-    <td>The language you speak. Available: 69 languages in 119 regional variants. Spoken punctuation works in German, English, Spanish, French, Italian, Dutch, Polish, Portuguese, Romanian, Turkish, Russian, Ukrainian and Filipino. A change takes effect the next time you switch the microphone on,
-        not mid-sentence.</td></tr>
+    <td>The language you speak. Available: 69 languages in 119 regional variants. Spoken punctuation works in German, English, Spanish, French, Italian, Dutch, Polish, Portuguese, Romanian, Turkish, Russian, Ukrainian and Filipino. A change applies
+        immediately, even while dictating.</td></tr>
+<tr><td>Microphone</td>
+    <td>Which microphone SpeechPilot uses. The preset is the default microphone.</td></tr>
+<tr><td>Microphone follows the active tab</td>
+    <td>When you switch tab or window, SpeechPilot goes on listening there if it is
+        already running there.</td></tr>
+<tr><td>Foreign-language filter</td>
+    <td>Drops sentences in another language, e.g. background music.</td></tr>
 <tr><td>Replace ß with ss</td>
-    <td>Swiss spelling. Applies to macros and bar texts as well.</td></tr>
+    <td>Swiss spelling. Applies to templates and bar texts as well.</td></tr>
 <tr><td>Capitalise after an emoji</td>
     <td>An emoji usually ends a sentence. Turn it off if you often use emoji
         mid-sentence.</td></tr>
 <tr><td>Show the microphone button on the page</td>
     <td>With it hidden, everything runs through the toolbar icon or the keyboard
         shortcut.</td></tr>
-<tr><td>Show the macro bar on the page</td>
-    <td>Shows the most recently used macro per letter group. The bar can be
+<tr><td>Show the template bar on the page</td>
+    <td>Shows the most recently used template per letter group. The bar can be
         dragged.</td></tr>
 <tr><td>Keyboard shortcut</td>
     <td>The default is <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Y</kbd>. Chrome manages
@@ -204,8 +212,8 @@ names and anything recognition keeps getting wrong.</p>
 Umlauts and case are ignored, as with replacements.</p>
 <p>Whether the next word is capitalised after an emoji is set in the first tab.</p>
 
-<h2 id="macros">7. Macros <span class="stufe">Complete</span></h2>
-<p>Macros are stored texts that answer to a short code: say the code, the whole text
+<h2 id="macros">7. Templates <span class="stufe">Complete</span></h2>
+<p>Templates are stored texts that answer to a short code: say the code, the whole text
 appears.</p>
 
 <h3>Codes</h3>
@@ -218,50 +226,54 @@ one would hide the other.</p>
 
 <h3>Creating them</h3>
 <ul>
-  <li><b>In the settings:</b> <b>Macros</b> tab → <b>+ New macro</b>, enter code and
+  <li><b>In the settings:</b> <b>Templates</b> tab → <b>+ New template</b>, enter code and
       text, <b>Save</b>.</li>
   <li><b>As you go:</b> select text on the website and click the <b>+</b> next to the
       microphone button. The text is already in the field. Choose a group (A–Z) — the
       code next to it, e.g. <b>B1</b>, is assigned in order.</li>
+  <li><b>Many at once:</b> <b>Paste list</b> takes a list from OneNote, Word or similar,
+      one template per line. Numbers are removed; the templates are then named
+      letter + 1, 2, 3 …</li>
 </ul>
 
-<figure><a href="/bilder/anleitung/makro-speichern-en.webp"><img src="/bilder/anleitung/makro-speichern-en.webp" alt="Saving a macro with the plus next to the microphone button" width="1080" height="520" loading="lazy"></a></figure>
+<figure><a href="/bilder/anleitung/makro-speichern-en.webp"><img src="/bilder/anleitung/makro-speichern-en.webp" alt="Saving a template with the plus next to the microphone button" width="1080" height="520" loading="lazy"></a></figure>
 
 <h3>Locking</h3>
-<p>So the same text does not go out twice when you misspeak, a used macro can be
+<p>So the same text does not go out twice when you misspeak, a used template can be
 locked: <em>off</em>, 1, 5 or 15 minutes, 1 or 8 hours, or <em>until reset</em>. The
-timed options release the macro on their own; with "until reset" it stays locked until
+timed options release the template on their own; with "until reset" it stays locked until
 you release it under <b>Release locks</b> — either one letter group or all of them.
-The count of how often a macro has been used is kept.</p>
+The count of how often a template has been used is kept.</p>
 
 <h3>Keeping the list in order</h3>
 <ul>
   <li><b>Search</b> and <b>first letter</b> filter the view; long lists are spread
       across pages.</li>
-  <li><b>Find duplicates</b> shows macros with identical text.</li>
+  <li><b>Find duplicates</b> shows templates with identical text.</li>
   <li><b>Delete shown</b> removes exactly what the current filter displays — that
       cannot be undone.</li>
 </ul>
 
 <h3>Saving and importing</h3>
-<p><b>Save macros</b> and <b>Import macros</b> deal with macros only, separately from
+<p><b>Export templates</b> and <b>Import templates</b> deal with templates only, separately from
 the general backup. On import, SpeechPilot asks what should happen:</p>
 <table>
 <tr><th>Replace everything</th><td>The existing set is discarded.</td></tr>
 <tr><th>Add</th><td>The file is added to what is there.</td></tr>
 <tr><th>Add without duplicate texts</th>
-    <td>As above, but macros whose text already exists are left out.</td></tr>
+    <td>As above, but templates whose text already exists are left out.</td></tr>
 </table>
-<p>For space reasons macros live on this computer only and do not travel through
-Chrome sync. Saving and importing is how they reach a second device.</p>
+<p><b>Export as CSV (Excel)</b> writes the templates to a table for Excel.</p>
+<p>For space reasons templates live on this computer only and do not travel through
+Chrome sync. Exporting and importing is how they reach a second device.</p>
 
-<h3>The macro bar</h3>
-<p>Switched on in the first tab, it shows the most recently used macro per letter
-group (F65 = group F, macro 65) and can be dragged around. <b>↺</b> opens the group
-selection: click a group or "all" and the used macros are free again.
+<h3>The template bar</h3>
+<p>Switched on in the first tab, it shows the most recently used template per letter
+group (F65 = group F, template 65) and can be dragged around. <b>↺</b> opens the group
+selection: click a group or "all" and the used templates are free again.
 <kbd>Shift</kbd>+click removes a group from the display.</p>
 
-<figure><a href="/bilder/anleitung/mikrofon-makroleiste-en.webp"><img src="/bilder/anleitung/mikrofon-makroleiste-en.webp" alt="Microphone button and macro bar" width="800" height="370" loading="lazy"></a></figure>
+<figure><a href="/bilder/anleitung/mikrofon-makroleiste-en.webp"><img src="/bilder/anleitung/mikrofon-makroleiste-en.webp" alt="Microphone button and template bar" width="800" height="370" loading="lazy"></a></figure>
 
 <div class="kachel">
 <p><b>Please note:</b> some platforms have rules about whether and how pre-written
@@ -270,7 +282,8 @@ responsibility is yours.</p>
 </div>
 
 <h2 id="bar">8. The bar <span class="stufe">Complete</span></h2>
-<p>The bar is the button strip on the right edge of the page. The <b>☰</b> next to the
+<p>The bar is the button strip at the edge of the page, on the right at first; <b>⇄</b>
+switches sides. The <b>☰</b> next to the
 microphone button shows and hides it. At the top it holds the profile selector, below
 that three drop-down lists, the text buttons and, at the very bottom, the
 <b>Customer / Me</b> block.</p>
@@ -283,8 +296,13 @@ that three drop-down lists, the text buttons and, at the very bottom, the
 <tr><th><b>+</b></th><td>create a new profile, e.g. for a second chat</td></tr>
 <tr><th><b>✎</b></th><td>rename the current profile</td></tr>
 <tr><th><b>✕</b></th><td>delete the current profile with all its texts and links</td></tr>
+<tr><th><b>⌫</b></th><td>clear the bar: delete all button texts and links of this profile, the profile itself stays</td></tr>
 <tr><th><b>⇥</b></th><td>indent the page so the bar doesn't cover it</td></tr>
+<tr><th><b>⇄</b></th><td>put the bar on the left or right, for this website</td></tr>
 <tr><th><b>A</b></th><td>switch auto-fill on and off (see below)</td></tr>
+<tr><th><b>#</b></th><td>count the messages of this profile, on and off, e.g. off for jobs not paid per message</td></tr>
+<tr><th><b>⧉</b></th><td>take the button texts from another profile, without links. The current texts are replaced.</td></tr>
+<tr><th>Compact profile care</th><td>turn the "Customer" and "Profile" cards on or off for this bar profile; auto-fill keeps working. The button appears when the chat is linked or the page has suitable fields. <kbd>Shift</kbd>+click shows the extension where customer and profile are on the page, <kbd>Alt</kbd>+click undoes that.</td></tr>
 </table>
 
 <h3>Text buttons</h3>
@@ -318,10 +336,11 @@ link has to be set again. That is what "field no. 3 does not exist on this page"
 means.</p>
 
 <h3>The three lists</h3>
-<p>Occupations, hobbies and names are maintained in the settings, in the <b>Bar</b>
-tab: one entry per line. On saving, blank lines and duplicates are removed and
+<p>The lists, for example for jobs, hobbies and names, are maintained in the settings, in
+the <b>Bar</b> tab: one entry per line. At first they are called "List 1" to "List 3";
+you can overwrite the label above each one. On saving, blank lines and duplicates are removed and
 everything is sorted alphabetically. The lists are shared by <b>all</b> profiles.</p>
-<p>An entry from a list goes into the linked field. The occupation and hobby choosers
+<p>An entry from a list goes into the linked field. The choosers for lists 1 and 2
 close by themselves after a few seconds, or straight away with a second click,
 <kbd>Esc</kbd> or a click on the page.</p>
 
@@ -362,15 +381,15 @@ question mark.</p>
 </div>
 
 <h3>Space</h3>
-<p>The width of the bar can be dragged at its left edge. <b>⇥</b> pushes the website
+<p>The width of the bar can be dragged at its inner edge. <b>⇥</b> pushes the website
 aside instead of letting the bar sit on top of it.</p>
 
 <h2 id="backup">9. Backup</h2>
 <p>In the first tab, <b>export</b> writes everything into one file: emoji,
-replacements, macros, the bar with its profiles, and all settings.</p>
+replacements, templates, the bar with its profiles, and all settings.</p>
 <p><b>import</b> replaces the entire set — you are asked first. If you only want to
-move macros, use the separate route in the Macros tab; when SpeechPilot recognises a
-pure macro file on import, it says so instead of wiping everything.</p>
+move templates, use the separate route in the Templates tab; when SpeechPilot recognises a
+pure template file on import, it says so instead of wiping everything.</p>
 <p>Make a backup before larger changes. It is also the way onto a second computer.</p>
 
 <h2 id="licence">10. Licence</h2>
@@ -381,7 +400,7 @@ without a licence.</p>
 <tr><th>Tier</th><th>Includes</th></tr>
 <tr><td>Free version</td><td>Dictation, built-in punctuation, capitalisation.</td></tr>
 <tr><td>Standard</td><td>Plus your own replacements and your own emoji words.</td></tr>
-<tr><td>Complete</td><td>Plus macros and the bar on the page.</td></tr>
+<tr><td>Complete</td><td>Plus templates and the bar on the page.</td></tr>
 </table>
 
 <h3>Unlocking</h3>
@@ -401,7 +420,7 @@ another computer. If the server was unreachable at that moment, the slot is free
 the next opportunity.</p>
 
 <h3>What happens to locked content</h3>
-<p>Nothing is lost. Macros and bar texts stay stored, they are simply not used without
+<p>Nothing is lost. Templates and bar texts stay stored, they are simply not used without
 the matching tier. After unlocking they are available immediately, with no need to
 reload the page.</p>
 
@@ -413,7 +432,7 @@ reload the page.</p>
       neither your audio nor the recognised text — only what is written into its input
       field.</li>
   <li>SpeechPilot stores neither the recording nor the recognised text.</li>
-  <li>Settings, replacements and emoji live in Chrome sync; macros stay local to this
+  <li>Settings, replacements and emoji live in Chrome sync; templates stay local to this
       device.</li>
   <li>No account, no sign-in. The only thing that leaves your computer is the licence
       check, at most once a day.</li>
@@ -443,8 +462,8 @@ reload the page.</p>
 <tr><td>Enter does not send</td>
     <td>Text was still being processed; that Enter committed it. The next one
         sends.</td></tr>
-<tr><td>A macro does not come out</td>
-    <td>It is locked ("already used") — <b>Release locks</b> in the Macros tab. Or
+<tr><td>A template does not come out</td>
+    <td>It is locked ("already used") — <b>Release locks</b> in the Templates tab. Or
         recognition wrote the code differently: look at the text in the field and add
         a second code if needed.</td></tr>
 <tr><td>A bar button writes into the wrong place</td>
@@ -468,14 +487,14 @@ reload the page.</p>
     <td>Turn dictation on and off (changeable in Chrome)</td></tr>
 <tr><th>Click the toolbar icon</th><td>Show/hide SpeechPilot on this tab</td></tr>
 <tr><th>Click the microphone button</th><td>Microphone on and off</td></tr>
-<tr><th><b>+</b> next to the microphone button</th><td>Save selected text as a macro</td></tr>
+<tr><th><b>+</b> next to the microphone button</th><td>Save selected text as a template</td></tr>
 <tr><th><b>☰</b> next to the microphone button</th><td>Show and hide the bar</td></tr>
 <tr><th>Right-click a bar button</th><td>Change its text</td></tr>
 <tr><th><kbd>Shift</kbd>+click a button or list</th><td>Link a field</td></tr>
 <tr><th><kbd>Alt</kbd>+click a button</th><td>Release the link</td></tr>
 <tr><th><kbd>Shift</kbd>+click on <b>A</b></th><td>Link the chat area</td></tr>
-<tr><th><b>↺</b> in the macro bar</th><td>Lift the locks of one group or all</td></tr>
-<tr><th><kbd>Shift</kbd>+click in the macro bar</th><td>Hide a group</td></tr>
+<tr><th><b>↺</b> in the template bar</th><td>Lift the locks of one group or all</td></tr>
+<tr><th><kbd>Shift</kbd>+click in the template bar</th><td>Hide a group</td></tr>
 <tr><th><kbd>Esc</kbd></th><td>Cancel linking</td></tr>
 <tr><th><kbd>Windows</kbd>+<kbd>.</kbd></th><td>Windows emoji keyboard</td></tr>
 </table>

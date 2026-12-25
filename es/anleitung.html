@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Manual de SpeechPilot – dictado por voz y macros en Chrome</title>
-<meta name="description" content="El manual completo de SpeechPilot: dictado, sustituciones, emojis, macros, barra y licencia.">
+<title>Manual de SpeechPilot – dictado por voz y plantillas en Chrome</title>
+<meta name="description" content="El manual completo de SpeechPilot: dictado, sustituciones, emojis, plantillas, barra y licencia.">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="128x128" href="/icon-128.png">
 <link rel="apple-touch-icon" href="/icon-128.png">
@@ -30,7 +30,7 @@
 <h1>SpeechPilot — Manual</h1>
 <p class="vorspann">Dictar en vez de teclear: lo que dices aparece en el campo donde
 está el cursor. Este manual explica todo lo que hace la extensión, desde el primer
-clic hasta las macros, la barra y la licencia.</p>
+clic hasta las plantillas, la barra y la licencia.</p>
 </div></div><div class="pegel" aria-hidden="true"></div>
 <div class="bahn inhaltsseite">
 
@@ -41,7 +41,7 @@ clic hasta las macros, la barra y la licencia.</p>
   <li><a href="#ajustes">Ajustes</a></li>
   <li><a href="#sustituciones">Sustituciones</a></li>
   <li><a href="#emojis">Emojis</a></li>
-  <li><a href="#macros">Macros</a></li>
+  <li><a href="#macros">Plantillas</a></li>
   <li><a href="#barra">La barra</a></li>
   <li><a href="#copia">Copia de seguridad</a></li>
   <li><a href="#licencia">Licencia</a></li>
@@ -78,7 +78,8 @@ fija SpeechPilot con la chincheta.</p>
 
 <h3>Abrir los ajustes</h3>
 <p>Clic derecho en el icono de SpeechPilot → <b>Opciones</b>. Ahí están todas las
-pestañas: ajustes, macros, emojis, sustituciones, barra, licencia y esta ayuda.</p>
+pestañas: SpeechPilot (los ajustes), plantillas, emojis, sustituciones, barra, contador de
+mensajes, licencia y esta ayuda.</p>
 
 <h2 id="dictar">2. Dictar</h2>
 
@@ -148,18 +149,25 @@ guardar.</p>
         inglés, español o «como el navegador». Actúa al instante y no tiene nada que
         ver con el reconocimiento.</td></tr>
 <tr><td>Idioma del reconocimiento</td>
-    <td>El idioma en el que hablas. Disponibles: 69 idiomas en 119 variantes regionales. Los signos de puntuación hablados funcionan en alemán, inglés, español, francés, italiano, neerlandés, polaco, portugués, rumano, turco, ruso, ucraniano y filipino. El cambio surte efecto al encender el micrófono la próxima
-        vez, no a mitad de frase.</td></tr>
+    <td>El idioma en el que hablas. Disponibles: 69 idiomas en 119 variantes regionales. Los signos de puntuación hablados funcionan en alemán, inglés, español, francés, italiano, neerlandés, polaco, portugués, rumano, turco, ruso, ucraniano y filipino. El cambio se aplica
+        de inmediato, también durante el dictado.</td></tr>
+<tr><td>Micrófono</td>
+    <td>Qué micrófono usa SpeechPilot. De entrada, el micrófono predeterminado.</td></tr>
+<tr><td>El micrófono sigue a la pestaña activa</td>
+    <td>Al cambiar de pestaña o ventana, SpeechPilot sigue escuchando allí si ya funciona
+        en ella.</td></tr>
+<tr><td>Filtro de otros idiomas</td>
+    <td>Descarta frases en otro idioma, p. ej. música de fondo.</td></tr>
 <tr><td>Sustituir ß por ss</td>
-    <td>Grafía suiza. Vale también para las macros y los textos de la barra.</td></tr>
+    <td>Grafía suiza. Vale también para las plantillas y los textos de la barra.</td></tr>
 <tr><td>Seguir en mayúscula tras un emoji</td>
     <td>Un emoji suele cerrar la frase. Desactívalo si usas emojis a mitad de
         frase.</td></tr>
 <tr><td>Mostrar el botón del micrófono en la página</td>
     <td>Sin él, todo va por el icono de la barra de Chrome o por el atajo de
         teclado.</td></tr>
-<tr><td>Mostrar la barra de macros en la página</td>
-    <td>Muestra, por grupo de letra, la última macro usada. Se puede
+<tr><td>Mostrar la barra de plantillas en la página</td>
+    <td>Muestra, por grupo de letra, la última plantilla usada. Se puede
         desplazar.</td></tr>
 <tr><td>Atajo de teclado</td>
     <td>Por defecto <kbd>Ctrl</kbd>+<kbd>Mayús</kbd>+<kbd>Y</kbd>. Chrome gestiona los
@@ -206,8 +214,8 @@ dictar.</p>
 diéresis y las mayúsculas se ignoran, igual que en las sustituciones.</p>
 <p>Si tras un emoji se sigue en mayúscula se ajusta en la primera pestaña.</p>
 
-<h2 id="macros">7. Macros <span class="stufe">Complete</span></h2>
-<p>Las macros son textos guardados que responden a un código corto: dices el código y
+<h2 id="macros">7. Plantillas <span class="stufe">Complete</span></h2>
+<p>Las plantillas son textos guardados que responden a un código corto: dices el código y
 aparece el texto entero.</p>
 
 <h3>Códigos</h3>
@@ -220,17 +228,20 @@ taparía al otro.</p>
 
 <h3>Crearlas</h3>
 <ul>
-  <li><b>En los ajustes:</b> pestaña <b>Macros</b> → <b>+ Nueva macro</b>, escribe
+  <li><b>En los ajustes:</b> pestaña <b>Plantillas</b> → <b>+ Nueva plantilla</b>, escribe
       código y texto, <b>Guardar</b>.</li>
   <li><b>Sobre la marcha:</b> selecciona texto en la web y pulsa el <b>+</b> junto al
       botón del micrófono. El texto ya aparece en el campo. Elige un grupo (A–Z); el
       código de al lado, p. ej. <b>B1</b>, se asigna por orden.</li>
+  <li><b>Muchas a la vez:</b> <b>Pegar lista</b> acepta una lista de OneNote, Word o
+      similar, una plantilla por línea. Los números se quitan; las plantillas se llaman
+      después letra + 1, 2, 3 …</li>
 </ul>
 
-<figure><a href="/bilder/anleitung/makro-speichern-es.webp"><img src="/bilder/anleitung/makro-speichern-es.webp" alt="Guardar una macro con el más junto al botón del micrófono" width="1080" height="520" loading="lazy"></a></figure>
+<figure><a href="/bilder/anleitung/makro-speichern-es.webp"><img src="/bilder/anleitung/makro-speichern-es.webp" alt="Guardar una plantilla con el más junto al botón del micrófono" width="1080" height="520" loading="lazy"></a></figure>
 
 <h3>Bloqueo</h3>
-<p>Para que el mismo texto no salga dos veces si te trabas, una macro usada se puede
+<p>Para que el mismo texto no salga dos veces si te trabas, una plantilla usada se puede
 bloquear: <em>desactivado</em>, 1, 5 o 15 minutos, 1 u 8 horas, o <em>hasta
 reiniciar</em>. Las opciones con tiempo la liberan solas; con «hasta reiniciar»
 permanece bloqueada hasta que la liberas con <b>Liberar bloqueos</b>, por grupo de
@@ -240,30 +251,31 @@ letra o todas. El recuento de usos se conserva.</p>
 <ul>
   <li><b>Buscar</b> y <b>letra inicial</b> filtran la vista; las listas largas se
       reparten en páginas.</li>
-  <li><b>Buscar duplicados</b> muestra las macros con el mismo texto.</li>
-  <li><b>Borrar lo mostrado</b> elimina justo lo que el filtro muestra: no se puede
+  <li><b>Buscar duplicados</b> muestra las plantillas con el mismo texto.</li>
+  <li><b>Borrar las mostradas</b> elimina justo lo que el filtro muestra: no se puede
       deshacer.</li>
 </ul>
 
 <h3>Guardar e importar</h3>
-<p><b>Guardar macros</b> e <b>Importar macros</b> trabajan solo con las macros, aparte
+<p><b>Exportar plantillas</b> e <b>Importar plantillas</b> trabajan solo con las plantillas, aparte
 de la copia general. Al importar, SpeechPilot pregunta qué hacer:</p>
 <table>
-<tr><th>Reemplazar todo</th><td>Se descarta lo que había.</td></tr>
+<tr><th>Sustituir todo</th><td>Se descarta lo que había.</td></tr>
 <tr><th>Añadir</th><td>El archivo se suma a lo existente.</td></tr>
-<tr><th>Añadir sin textos duplicados</th>
-    <td>Igual que arriba, pero las macros cuyo texto ya existe se quedan fuera.</td></tr>
+<tr><th>Añadir sin textos repetidos</th>
+    <td>Igual que arriba, pero las plantillas cuyo texto ya existe se quedan fuera.</td></tr>
 </table>
-<p>Por espacio, las macros viven solo en este ordenador y no viajan con la
-sincronización de Chrome. A un segundo equipo llegan guardando e importando.</p>
+<p><b>Exportar como CSV (Excel)</b> escribe las plantillas en una tabla para Excel.</p>
+<p>Por espacio, las plantillas viven solo en este ordenador y no viajan con la
+sincronización de Chrome. A un segundo equipo llegan exportando e importando.</p>
 
-<h3>La barra de macros</h3>
-<p>Si está activada en la primera pestaña, muestra por grupo de letra la última macro
-usada (F65 = grupo F, macro 65) y se puede desplazar con el ratón. <b>↺</b> abre la
-selección de grupos: pulsa un grupo o «todos» y las macros usadas vuelven a estar
+<h3>La barra de plantillas</h3>
+<p>Si está activada en la primera pestaña, muestra por grupo de letra la última plantilla
+usada (F65 = grupo F, plantilla 65) y se puede desplazar con el ratón. <b>↺</b> abre la
+selección de grupos: pulsa un grupo o «todos» y las plantillas usadas vuelven a estar
 libres. <kbd>Mayús</kbd>+clic quita un grupo de la vista.</p>
 
-<figure><a href="/bilder/anleitung/mikrofon-makroleiste-es.webp"><img src="/bilder/anleitung/mikrofon-makroleiste-es.webp" alt="Botón del micrófono y barra de macros" width="800" height="370" loading="lazy"></a></figure>
+<figure><a href="/bilder/anleitung/mikrofon-makroleiste-es.webp"><img src="/bilder/anleitung/mikrofon-makroleiste-es.webp" alt="Botón del micrófono y barra de plantillas" width="800" height="370" loading="lazy"></a></figure>
 
 <div class="kachel">
 <p><b>Ten en cuenta:</b> algunas plataformas regulan si se pueden usar textos
@@ -272,7 +284,8 @@ responsabilidad es tuya.</p>
 </div>
 
 <h2 id="barra">8. La barra <span class="stufe">Complete</span></h2>
-<p>La barra es la tira de botones del borde derecho. El <b>☰</b> junto al botón del
+<p>La barra es la tira de botones del borde de la página, al principio a la derecha;
+<b>⇄</b> la cambia de lado. El <b>☰</b> junto al botón del
 micrófono la muestra y la oculta. Arriba tiene el selector de perfil, debajo tres listas
 desplegables, los botones de texto y, al final, el bloque <b>Cliente / Yo</b>.</p>
 
@@ -284,8 +297,13 @@ desplegables, los botones de texto y, al final, el bloque <b>Cliente / Yo</b>.</
 <tr><th><b>+</b></th><td>crear un perfil nuevo, p. ej. para un segundo chat</td></tr>
 <tr><th><b>✎</b></th><td>cambiar el nombre del perfil actual</td></tr>
 <tr><th><b>✕</b></th><td>borrar el perfil actual con todos sus textos y vínculos</td></tr>
+<tr><th><b>⌫</b></th><td>vaciar la barra: borrar todos los textos de botones y vínculos de este perfil; el perfil se conserva</td></tr>
 <tr><th><b>⇥</b></th><td>desplazar la página para que la barra no la tape</td></tr>
+<tr><th><b>⇄</b></th><td>poner la barra a la izquierda o a la derecha, para este sitio web</td></tr>
 <tr><th><b>A</b></th><td>activar y desactivar el relleno automático (ver abajo)</td></tr>
+<tr><th><b>#</b></th><td>contar los mensajes de este perfil, sí o no; p. ej. no para trabajos que no se pagan por mensaje</td></tr>
+<tr><th><b>⧉</b></th><td>tomar los textos de botones de otro perfil, sin vínculos. Los textos actuales se reemplazan.</td></tr>
+<tr><th>Perfil compacto</th><td>activar o desactivar las tarjetas «Cliente» y «Perfil» para este perfil de la barra; el relleno automático sigue funcionando. El botón aparece cuando el chat está vinculado o la página tiene campos adecuados. <kbd>Mayús</kbd>+clic indica a la extensión dónde están cliente y perfil en la página, <kbd>Alt</kbd>+clic lo deshace.</td></tr>
 </table>
 
 <h3>Botones de texto</h3>
@@ -320,11 +338,12 @@ hay que volver a vincular. Eso significa el aviso «el campo n.º 3 no existe en
 página».</p>
 
 <h3>Las tres listas</h3>
-<p>Profesiones, aficiones y nombres se editan en los ajustes, en la pestaña
-<b>Barra</b>: una entrada por línea. Al guardar se quitan las líneas vacías y los
+<p>Las listas, por ejemplo de profesiones, aficiones y nombres, se editan en los ajustes,
+en la pestaña <b>Barra</b>: una entrada por línea. Al principio se llaman «Lista 1» a
+«Lista 3»; puedes cambiar la etiqueta que hay encima. Al guardar se quitan las líneas vacías y los
 duplicados y se ordena todo alfabéticamente. Las listas son comunes a <b>todos</b> los
 perfiles.</p>
-<p>Una entrada de la lista va al campo vinculado. La selección de profesión y afición
+<p>Una entrada de la lista va al campo vinculado. La selección de las listas 1 y 2
 se cierra sola a los pocos segundos, o al momento con un segundo clic, con
 <kbd>Esc</kbd> o con un clic en la página.</p>
 
@@ -365,15 +384,15 @@ interrogación.</p>
 </div>
 
 <h3>Espacio</h3>
-<p>El ancho de la barra se arrastra desde su borde izquierdo. Con <b>⇥</b> la web se
+<p>El ancho de la barra se arrastra desde su borde interior. Con <b>⇥</b> la web se
 aparta en vez de quedar debajo de la barra.</p>
 
 <h2 id="copia">9. Copia de seguridad</h2>
 <p>En la primera pestaña, <b>exportar</b> guarda todo en un archivo: emojis,
-sustituciones, macros, la barra con sus perfiles y todos los ajustes.</p>
+sustituciones, plantillas, la barra con sus perfiles y todos los ajustes.</p>
 <p><b>importar</b> reemplaza todo el contenido; se pregunta antes. Si solo quieres
-mover macros, usa el camino propio de la pestaña Macros; si SpeechPilot detecta al
-importar un archivo que solo contiene macros, lo advierte en vez de borrarlo todo.</p>
+mover plantillas, usa el camino propio de la pestaña Plantillas; si SpeechPilot detecta al
+importar un archivo que solo contiene plantillas, lo advierte en vez de borrarlo todo.</p>
 <p>Haz una copia antes de cambios grandes. Es también la vía para pasar a un segundo
 ordenador.</p>
 
@@ -386,7 +405,7 @@ sin licencia.</p>
 <tr><td>Versión gratuita</td>
     <td>Dictado, puntuación de serie, mayúsculas.</td></tr>
 <tr><td>Standard</td><td>Además, sustituciones propias y palabras de emoji propias.</td></tr>
-<tr><td>Complete</td><td>Además, macros y la barra en la página.</td></tr>
+<tr><td>Complete</td><td>Además, plantillas y la barra en la página.</td></tr>
 </table>
 
 <h3>Activar</h3>
@@ -406,7 +425,7 @@ usar en otro ordenador. Si en ese momento no había conexión, la plaza se liber
 siguiente ocasión.</p>
 
 <h3>Qué pasa con lo bloqueado</h3>
-<p>No se pierde nada. Las macros y los textos de la barra siguen guardados, solo que
+<p>No se pierde nada. Las plantillas y los textos de la barra siguen guardados, solo que
 sin el nivel adecuado no se usan. Tras activar están disponibles al momento, sin
 recargar la página.</p>
 
@@ -418,7 +437,7 @@ recargar la página.</p>
       audio ni el texto reconocido, solo lo que se escribe en su campo.</li>
   <li>SpeechPilot no guarda ni la grabación ni el texto reconocido.</li>
   <li>Los ajustes, las sustituciones y los emojis van en la sincronización de Chrome;
-      las macros se quedan en este equipo.</li>
+      las plantillas se quedan en este equipo.</li>
   <li>Sin cuenta y sin registro. Lo único que sale del ordenador es la comprobación de
       la licencia, como mucho una vez al día.</li>
 </ul>
@@ -446,9 +465,9 @@ recargar la página.</p>
         queda teclear.</td></tr>
 <tr><td>Intro no envía</td>
     <td>Quedaba texto en proceso; ese Intro lo ha fijado. El siguiente envía.</td></tr>
-<tr><td>Una macro no sale</td>
+<tr><td>Una plantilla no sale</td>
     <td>Está bloqueada («ya se ha usado»): <b>Liberar bloqueos</b> en la pestaña
-        Macros. O el reconocimiento ha escrito el código de otra forma: mira el texto
+        Plantillas. O el reconocimiento ha escrito el código de otra forma: mira el texto
         del campo y crea un segundo código si hace falta.</td></tr>
 <tr><td>Un botón de la barra escribe donde no debe</td>
     <td>La página ha mostrado u ocultado un campo y la posición ya no coincide. Vuelve
@@ -473,14 +492,14 @@ recargar la página.</p>
     <td>Encender y apagar el dictado (modificable en Chrome)</td></tr>
 <tr><th>Clic en el icono</th><td>Mostrar/ocultar SpeechPilot en esta pestaña</td></tr>
 <tr><th>Clic en el botón del micrófono</th><td>Micrófono encendido y apagado</td></tr>
-<tr><th><b>+</b> junto al micrófono</th><td>Guardar el texto seleccionado como macro</td></tr>
+<tr><th><b>+</b> junto al micrófono</th><td>Guardar el texto seleccionado como plantilla</td></tr>
 <tr><th><b>☰</b> junto al micrófono</th><td>Mostrar y ocultar la barra</td></tr>
 <tr><th>Clic derecho en un botón de la barra</th><td>Cambiar su texto</td></tr>
 <tr><th><kbd>Mayús</kbd>+clic en un botón o lista</th><td>Vincular un campo</td></tr>
 <tr><th><kbd>Alt</kbd>+clic en un botón</th><td>Deshacer el vínculo</td></tr>
 <tr><th><kbd>Mayús</kbd>+clic en <b>A</b></th><td>Vincular el área de chat</td></tr>
-<tr><th><b>↺</b> en la barra de macros</th><td>Quitar el bloqueo de un grupo o de todos</td></tr>
-<tr><th><kbd>Mayús</kbd>+clic en la barra de macros</th><td>Ocultar un grupo</td></tr>
+<tr><th><b>↺</b> en la barra de plantillas</th><td>Quitar el bloqueo de un grupo o de todos</td></tr>
+<tr><th><kbd>Mayús</kbd>+clic en la barra de plantillas</th><td>Ocultar un grupo</td></tr>
 <tr><th><kbd>Esc</kbd></th><td>Cancelar la vinculación</td></tr>
 <tr><th><kbd>Windows</kbd>+<kbd>.</kbd></th><td>Teclado de emojis de Windows</td></tr>
 </table>
