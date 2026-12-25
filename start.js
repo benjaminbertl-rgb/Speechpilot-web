@@ -1,14 +1,15 @@
 // Startseite: Diktat-Vorfuehrung und Leiste zum Ausprobieren. Ohne Skript steht der fertige Text da.
 (function () {
-  var buehne = document.querySelector('.buehne'), feld = buehne.querySelector('.feld'),
+  var buehne = document.querySelector('.buehne'), feld = buehne.querySelector('.feld'), cursor = feld.querySelector('.cursor'),
       knopf = buehne.querySelector('.fuss button'), takt;
   function diktieren() {
     clearInterval(takt);
     var w = feld.querySelectorAll('span:not(.cursor)'), i = 0;
+    feld.prepend(cursor);
     w.forEach(function (s) { s.classList.remove('da'); });
     buehne.classList.add('spricht');
     takt = setInterval(function () {
-      if (i < w.length) { w[i++].classList.add('da'); return; }
+      if (i < w.length) { w[i].classList.add('da'); w[i++].after(cursor); return; }
       clearInterval(takt); buehne.classList.remove('spricht');
     }, 150);   // rund 4 Sekunden, unter der 5-Sekunden-Grenze fuer Bewegung ohne Pausenknopf
   }

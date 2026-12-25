@@ -87,7 +87,7 @@ figcaption{font-size:.9rem;color:var(--blass);margin-top:12px;max-width:66ch}
 .probe{background:var(--geraet);color:var(--geraet-text);border-radius:14px;padding:18px;line-height:1.45}
 .blase{width:fit-content;max-width:86%;padding:10px 14px;background:var(--geraet-2);border-radius:12px 12px 12px 3px;margin:0 0 14px}
 .feld{background:#111827;border:1px solid #46546d;border-radius:10px;padding:14px 16px;margin:0;max-width:none;min-height:7.4em;font-size:1.125rem;text-wrap:wrap}
-.feld .cursor{width:2px;height:1.1em;margin-left:2px;vertical-align:-.18em}
+.feld .cursor{width:2px;height:1.1em;margin:0 -4px 0 2px;vertical-align:-.18em}
 .spricht .feld span:not(.da,.cursor){opacity:0}
 .fuss{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:14px;min-height:64px}
 .fuss button{font:600 1rem "Onest",system-ui,sans-serif;color:var(--geraet-text);background:var(--geraet-2);border:0;border-radius:8px;min-height:44px;padding:0 16px;cursor:pointer}
