@@ -4,7 +4,7 @@
   var d = new Date(), t = d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate();
   if ((t < 20261201 || t > 20270106) && !/[?&]aktion/.test(location.search)) return;
   document.documentElement.classList.add('xmas-an');
-  document.querySelectorAll('a[href*="lemonsqueezy.com/checkout"]').forEach(function (a) {
-    a.href += '&checkout[discount_code]=XMAS26';
+  document.querySelectorAll('a[href*="checkout.dodopayments.com"]:not([href*="pdt_0Nur4gkrez4xIDLEuw9A8"])').forEach(function (a) {
+    a.href += '&discountCode=XMAS26';
   });
 })();

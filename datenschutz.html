@@ -133,63 +133,43 @@ entfernt, wenn die Erweiterung deinstalliert wird. Einzelne Bestände
 lassen sich in den Optionen löschen; dort gibt es auch einen Export als
 Datei.</p>
 <h2>Zahlungsabwicklung</h2>
-<p><strong>Dodo Payments.</strong> Käufe aus der Erweiterung heraus und das Monatsabo laufen
-über Dodo Payments, das als Verkäufer auftritt (Merchant of Record). Dort werden
-E-Mail-Adresse, Zahlungsdaten und die Angaben für die Steuer erhoben; der Herausgeber sieht
-die Bestelldaten, aber keine vollständigen Kartendaten. Zur Prüfung sendet die Erweiterung
-den Lizenzschlüssel und eine Gerätekennung an <code>live.dodopayments.com</code>, dabei
-wird technisch bedingt die IP-Adresse übertragen. Das gilt auch für Schlüssel, die über
-Lemon Squeezy gekauft wurden. Ohne eingetragenen Schlüssel gibt es keine Verbindung.
-Übermittlungen in Drittländer stützt Dodo Payments auf EU-Standardvertragsklauseln:
-https://dodopayments.com/legal/privacy-policy</p>
-<p>Für Käufe über Lemon Squeezy gilt:</p>
-<p>Kostenpflichtige Funktionen werden über <strong>Lemon Squeezy</strong> verkauft
-(Sold through Link, LLC, Salt Lake City, USA). Lemon Squeezy tritt dabei
-als Verkäufer auf (Merchant of Record); der Kaufvertrag über die
-kostenpflichtige Lizenz kommt mit diesem Unternehmen zustande, das auch
-die Umsatzsteuer abführt.</p>
+<p>Kostenpflichtige Funktionen werden über <strong>Dodo Payments</strong> verkauft
+(Dodo Payments Inc., 8 The Green, Ste A, Dover, Delaware 19901, USA). Dodo Payments tritt
+dabei als Verkäufer auf (Merchant of Record); der Kaufvertrag über die kostenpflichtige
+Lizenz kommt mit diesem Unternehmen zustande, das auch die Umsatzsteuer abführt.</p>
 <p><strong>Ohne Kauf.</strong> Wer die Erweiterung nur kostenlos nutzt, übermittelt an
-Lemon Squeezy keine Daten. Die Erweiterung nimmt von sich aus keine
+Dodo Payments keine Daten. Ohne eingetragenen Lizenzschlüssel nimmt die Erweiterung keine
 Verbindung dorthin auf.</p>
-<p><strong>Beim Kauf.</strong> Der Kauf findet auf den Seiten von Lemon Squeezy statt.
-Dort werden die für den Vertrag nötigen Daten erhoben: E-Mail-Adresse,
+<p><strong>Beim Kauf.</strong> Der Kauf findet auf den Seiten von Dodo Payments statt.
+Dort werden die für den Vertrag nötigen Daten erhoben: Name, E-Mail-Adresse,
 Zahlungsdaten und die für die Steuerberechnung erforderlichen Angaben
-(insbesondere das Land). Zahlungsdaten werden von Lemon Squeezy und
+(insbesondere das Land). Zahlungsdaten werden von Dodo Payments und
 dessen Zahlungsdienstleistern verarbeitet; vollständige Kartendaten
 erhält der Herausgeber nicht.</p>
-<p><strong>Was der Herausgeber sieht.</strong> Im Händlerbereich von Lemon Squeezy sind
-die Bestelldaten einsehbar: E-Mail-Adresse, Zeitpunkt, Betrag, Land und
+<p><strong>Was der Herausgeber sieht.</strong> Im Händlerbereich von Dodo Payments sind
+die Bestelldaten einsehbar: Name, E-Mail-Adresse, Rechnungsanschrift, Zeitpunkt, Betrag und
 Status der Bestellung.</p>
 <p><strong>Freischaltung.</strong> Nach dem Kauf wird ein Lizenzschlüssel per E-Mail
 versendet. Er wird in den Optionen der Erweiterung eingetragen und dort
 lokal gespeichert. Zur Prüfung sendet die Erweiterung diesen Schlüssel an
-<code>api.lemonsqueezy.com</code>; dabei wird technisch bedingt die IP-Adresse
+<code>live.dodopayments.com</code>; dabei wird technisch bedingt die IP-Adresse
 übertragen. Übermittelt werden ausschließlich der Lizenzschlüssel und
 eine Gerätekennung — keine diktierten Texte, keine Makros, keine
 Listeninhalte.</p>
+<p><strong>Frühere Käufe.</strong> Bis Dezember 2026 lief der Verkauf über Lemon Squeezy; dort
+können Bestelldaten aus dieser Zeit noch gespeichert sein. Kennt Dodo Payments einen
+Schlüssel nicht, fragt die Erweiterung bis 31. März 2027 ersatzweise bei
+<code>api.lemonsqueezy.com</code> nach.</p>
 <p><strong>Rechtsgrundlage.</strong> Vertragserfüllung nach Art. 6 Abs. 1 lit. b DSGVO;
 für gesetzliche Aufbewahrungspflichten Art. 6 Abs. 1 lit. c DSGVO.</p>
-<p><strong>Übermittlung in die USA.</strong> Lemon Squeezy hat seinen Sitz in den
-Vereinigten Staaten. Grundlage der Übermittlung ist der
-Auftragsverarbeitungsvertrag des Anbieters einschließlich der
-EU-Standardvertragsklauseln:
-https://www.lemonsqueezy.com/dpa</p>
+<p><strong>Übermittlung in die USA.</strong> Dodo Payments hat seinen Sitz in den
+Vereinigten Staaten und stützt Übermittlungen in Drittländer nach eigenen Angaben auf die
+EU-Standardvertragsklauseln.</p>
+<p><strong>Speicherdauer.</strong> Dodo Payments speichert die Daten nach eigenen Angaben nur so
+lange, wie es für den jeweiligen Zweck und gesetzliche Pflichten — insbesondere
+steuerliche — nötig ist.</p>
 <p><strong>Weitere Informationen.</strong>
-Lemon Squeezy — Datenschutzerklärung: https://www.lemonsqueezy.com/privacy
-Lemon Squeezy — Auftragsverarbeitungsvertrag: https://www.lemonsqueezy.com/dpa</p>
-<p><strong>Speicherdauer.</strong> Nach dem Ende der Verarbeitung löscht Lemon Squeezy die
-Daten innerhalb von zehn Werktagen (Ziff. 9.1 des
-Auftragsverarbeitungsvertrags), Kontodaten innerhalb von 30 Tagen nach
-Löschung des Kontos. Ausgenommen sind Daten, die zur Erfüllung gesetzlicher
-Aufbewahrungspflichten — insbesondere steuerlicher — weiter vorgehalten
-werden müssen.</p>
-<p><strong>Unterauftragnehmer.</strong> Eine namentliche Liste veröffentlicht der Anbieter
-nicht. Benannt werden Kategorien: IT-Dienstleister, Datenspeicherung,
-Hosting und Server, Fehlerprotokollierung, Inkasso, Wartung und
-Fehlerbehebung, Marketing, Berufsträger und Betreiber von Zahlungssystemen;
-namentlich genannt ist MailChimp für den E-Mail-Versand. Der Einsatz von
-Unterauftragnehmern ist nach Ziff. 5.1 des Auftragsverarbeitungsvertrags an
-die Zustimmung des Verantwortlichen gebunden.</p>
+Dodo Payments — Datenschutzerklärung: https://dodopayments.com/legal/privacy-policy</p>
 <h2>Website</h2>
 <p><strong>Hosting.</strong> speechpilot.vip wird über GitHub Pages
 (GitHub Inc., USA) ausgeliefert. Beim Aufruf jeder Seite verarbeitet GitHub
@@ -211,7 +191,7 @@ zusammengefasste Statistik (Google Analytics) bereit; SpeechPilot selbst
 <h2>Empfänger</h2>
 <p>Google (Kontosynchronisierung und Spracherkennung — beides Bestandteil
 des Browsers) sowie — nur bei Erwerb kostenpflichtiger Funktionen —
-Dodo Payments oder Lemon Squeezy als Verkäufer. Für die Website: GitHub (Hosting) und
+Dodo Payments als Verkäufer. Für die Website: GitHub (Hosting) und
 Google (Abschiedsformular). Darüber hinaus keine.</p>
 <h2>Limited Use</h2>
 <p>Die Verwendung der Daten durch SpeechPilot erfüllt die Anforderungen der
