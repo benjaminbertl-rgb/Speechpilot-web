@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" class="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -21,23 +21,29 @@
 <meta property="og:image:width" content="440">
 <meta property="og:image:height" content="280">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#005fae">
+<link rel="preload" href="/fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/stil.css">
-<script src="/aktion.js" defer></script>
+<script src="/aktion.js"></script>
+<script src="/start.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://liofree.com/#organization", "name": "Liofree Software", "url": "https://liofree.com/", "email": "contact@speechpilot.vip"}, {"@type": "SoftwareApplication", "@id": "https://speechpilot.vip/#app", "name": "SpeechPilot", "url": "https://speechpilot.vip/es/", "description": "Extensión de Chrome para quien escribe todo el día: perfil y respuestas estándar con un clic, el resto por voz directo en el campo del chat. Pago único o suscripción mensual, sin cuenta.", "applicationCategory": "BrowserApplication", "operatingSystem": "Chrome", "inLanguage": "es", "image": "https://speechpilot.vip/icon-128.png", "installUrl": "https://chromewebstore.google.com/detail/ngnnlmgieifoalkcjfdpihmkepcbfcpg", "publisher": {"@id": "https://liofree.com/#organization"}, "offers": [{"@type": "Offer", "name": "Basic", "price": "0", "priceCurrency": "EUR", "url": "https://chromewebstore.google.com/detail/ngnnlmgieifoalkcjfdpihmkepcbfcpg"}, {"@type": "Offer", "name": "Standard", "price": "24.00", "priceCurrency": "EUR", "url": "https://checkout.dodopayments.com/buy/pdt_0NtUNuwFOBg5cVjriOUCu?quantity=1"}, {"@type": "Offer", "name": "Complete", "price": "49.00", "priceCurrency": "EUR", "url": "https://checkout.dodopayments.com/buy/pdt_0NtUNuic1QlZDQpGfzOnc?quantity=1"}, {"@type": "Offer", "name": "Complete (mensual)", "price": "9.90", "priceCurrency": "EUR", "url": "https://checkout.dodopayments.com/buy/pdt_0Nur4gkrez4xIDLEuw9A8?quantity=1", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "9.90", "priceCurrency": "EUR", "billingDuration": "P1M"}}]}]}</script>
 </head>
 <body>
 <header><div class="bahn">
-  <a class="marke" href="/es/"><img src="/favicon-32.png" alt="" width="22" height="22">SpeechPilot</a><a class="von" href="https://liofree.com/es/">by Liofree</a>
-  <nav><a href="/es/">Inicio</a><a href="/es/anleitung.html">Manual</a><a href="/es/bilder.html">Imágenes</a><a href="/es/vergleich.html">Comparativa</a><a href="/es/faq.html">FAQ</a><a href="/es/nutzung.html">Condiciones</a><a href="/es/erstattung.html">Reembolsos</a><a href="/es/datenschutz.html">Privacidad</a><span class="sprachen" aria-label="Idioma"><a href="/" hreflang="de">DE</a><a href="/en/" hreflang="en">EN</a><a class="aktiv" href="/es/" hreflang="es">ES</a></span></nav>
+  <a class="marke" href="/es/"><img src="/bilder/symbol.webp" alt="" width="34" height="34">SpeechPilot</a><a class="von" href="https://liofree.com/es/">by Liofree</a>
+  <nav aria-label="Menú principal"><button class="menue-knopf" type="button" popovertarget="menue">Menú</button><div id="menue" popover><a href="/es/" aria-current="page">Inicio</a><a href="/es/anleitung.html">Manual</a><a href="/es/bilder.html">Imágenes</a><a href="/es/vergleich.html">Comparativa</a><a href="/es/faq.html">FAQ</a><a href="/es/nutzung.html">Condiciones</a><a href="/es/erstattung.html">Reembolsos</a><a href="/es/datenschutz.html">Privacidad</a></div></nav>
+  <div class="sprachen" role="group" aria-label="Idioma"><a href="/" hreflang="de">DE</a><a href="/en/" hreflang="en">EN</a><a class="aktiv" aria-current="true" href="/es/" hreflang="es">ES</a></div>
 </div></header>
 
-<main class="bahn">
+<main class="start">
 
-<h1>Habla en vez de teclear</h1>
+<section class="buehne"><div class="bahn">
+<h1>Habla en vez de teclear<span class="cursor" aria-hidden="true"></span></h1>
+<div class="zwei">
+<div>
 <p class="vorspann">Perfil y respuestas estándar con un clic, el resto por voz — directo
 en el campo del chat. Sin cuenta, sin app. Hecho para quien escribe mensajes todo el día.</p>
-
-<p><a class="knopf" href="https://chromewebstore.google.com/detail/ngnnlmgieifoalkcjfdpihmkepcbfcpg?utm_source=website&amp;utm_medium=referral&amp;utm_campaign=speechpilot_vip_es">Instalar desde Chrome Web Store</a> <span>– Complete gratis los primeros 14 días</span></p>
-
+<p class="cta"><a class="knopf" href="https://chromewebstore.google.com/detail/ngnnlmgieifoalkcjfdpihmkepcbfcpg?utm_source=website&amp;utm_medium=referral&amp;utm_campaign=speechpilot_vip_es">Instalar desde Chrome Web Store</a> <span>Complete gratis los primeros 14 días</span></p>
 <aside class="aktion" aria-label="Oferta de Navidad">
   <svg class="aktion-baum" viewBox="0 0 24 28" width="30" height="35" aria-hidden="true"><path d="M12 1 6 9h3l-5 7h4l-5 7h18l-5-7h4l-5-7h3z" fill="currentColor"/><rect x="10.5" y="23" width="3" height="4" rx=".5" fill="#a0785a"/></svg>
   <div>
@@ -46,33 +52,52 @@ en el campo del chat. Sin cuenta, sin app. Hecho para quien escribe mensajes tod
     <p class="aktion-klein">Pago único, para siempre. El código <span class="aktion-code">XMAS26</span> se aplica al comprar · hasta el 6&nbsp;de&nbsp;enero</p>
   </div>
 </aside>
-
-<div class="luecke"></div>
-
-<h2>Las notas del perfil de un vistazo, sin desplazarte</h2>
-<p>Los datos estándar, como preferencias, estado civil, etc., se rellenan automáticamente, en el cliente y en el perfil. Si el cliente escribe «Me llamo Diego, tengo 42 años y soy de Murcia» o «Estoy divorciado», aparece enseguida en el campo correcto.</p>
+</div>
 <figure>
+<div class="probe">
+<p class="blase">Senderismo, si el tiempo aguanta. ¿Y tú?</p>
+<p class="feld"><span>¡Qué</span> <span>buen</span> <span>plan!</span> <span>El</span> <span>fin</span> <span>de</span> <span>semana</span> <span>pasado</span> <span>subí</span> <span>al</span> <span>monte</span> <span>y</span> <span>las</span> <span>vistas</span> <span>de</span> <span>la</span> <span>ciudad</span> <span>siempre</span> <span>me</span> <span>encantan.</span> <span>¿Tienes</span> <span>alguna</span> <span>ruta</span> <span>favorita</span> <span>por</span> <span>la</span> <span>zona?</span><span class="cursor" aria-hidden="true"></span></p>
+<div class="fuss"><button type="button" hidden>Repetir</button><img class="mikro" src="/bilder/symbol.webp" alt="" width="64" height="64"></div>
+</div>
+<figcaption>Recreación, el chat es inventado.</figcaption>
+</figure>
+</div>
+</div></section><div class="pegel" aria-hidden="true"></div>
+
+<section><div class="bahn teilung">
+<h2>Las notas del perfil de un vistazo, sin desplazarte</h2>
+<div>
+<p>Los datos estándar, como preferencias, estado civil, etc., se rellenan automáticamente, en el cliente y en el perfil. Si el cliente escribe «Me llamo Diego, tengo 42 años y soy de Murcia» o «Estoy divorciado», aparece enseguida en el campo correcto.</p>
+</div>
+<figure class="bild">
   <picture>
     <source media="(max-width:480px)" srcset="/bilder/profilnotizen-schmal-es.webp" width="780" height="1624">
     <img src="/bilder/profilnotizen-breit-es.webp" width="1560" height="924" loading="lazy" alt="A la izquierda un chat, a la derecha las tarjetas Cliente y Perfil. Rellenado: Diego 42, Murcia, Divorciado, Relación y Soltera.">
   </picture>
   <figcaption>Tarjetas de SpeechPilot 1.0.1, chat y personas inventados. En naranja, lo que se acaba de rellenar.</figcaption>
 </figure>
+<div>
 <p>Los datos estándar los eliges tú, por ejemplo «Soltera», «Divorciado» o «Relación», y los vinculas una vez por sitio web con los campos y el chat. Lo que ya está en el perfil se queda. Aun así, échale un vistazo: puede haber algún error.</p>
-
-<h2>Qué hace</h2>
-<div class="kachel">
-  <p><strong>Notas del perfil automáticas.</strong> Los datos estándar, como preferencias, estado civil, etc., se rellenan directamente, en cliente y perfil.</p>
-  <p><strong>Tarjetas «Cliente» y «Perfil».</strong> Todos los campos del perfil de un vistazo junto al chat, sin desplazarte, y se pueden mover. Lo que no es un dato estándar lo tecleas o lo dictas directamente en la tarjeta. Se activan en la barra (☰).</p>
-  <p><strong>Dictado donde está el cursor.</strong> Haz una pausa y sigue hablando. Selecciona una palabra en mitad de la frase y dila de nuevo.</p>
-  <p><strong>Plantillas propias mediante atajos.</strong> Dices un atajo corto y aparece el texto entero. Si quieres, la plantilla usada se bloquea para que el mismo texto no salga dos veces.</p>
-  <p><strong>Una barra con perfiles.</strong> Textos propios en botones para cada sitio web, que escriben en campos definidos de antemano.</p>
-  <p><strong>Sustituciones para lo que el reconocimiento escribe mal.</strong> Términos técnicos, nombres propios, abreviaturas. Se anotan una vez y a partir de ahí salen bien.</p>
-  <p><strong>Emojis y signos de puntuación por voz.</strong> También mayúsculas después del final de una frase.</p>
-  <p style="margin-bottom:0"><strong>Sin textos de IA.</strong> SpeechPilot no se inventa nada. Las palabras son tuyas.</p>
 </div>
+</div></section>
 
+<section><div class="bahn">
+<h2>Qué hace</h2>
+<dl class="tasten-liste">
+<div><dt>Notas del perfil automáticas</dt><dd>Los datos estándar, como preferencias, estado civil, etc., se rellenan directamente, en cliente y perfil.</dd></div>
+<div><dt>Tarjetas «Cliente» y «Perfil»</dt><dd>Todos los campos del perfil de un vistazo junto al chat, sin desplazarte, y se pueden mover. Lo que no es un dato estándar lo tecleas o lo dictas directamente en la tarjeta. Se activan en la barra (☰).</dd></div>
+<div><dt>Dictado donde está el cursor</dt><dd>Haz una pausa y sigue hablando. Selecciona una palabra en mitad de la frase y dila de nuevo.</dd></div>
+<div><dt>Plantillas propias mediante atajos</dt><dd>Dices un atajo corto y aparece el texto entero. Si quieres, la plantilla usada se bloquea para que el mismo texto no salga dos veces.</dd></div>
+<div><dt>Una barra con perfiles</dt><dd>Textos propios en botones para cada sitio web, que escriben en campos definidos de antemano.</dd></div>
+<div><dt>Sustituciones para lo que el reconocimiento escribe mal</dt><dd>Términos técnicos, nombres propios, abreviaturas. Se anotan una vez y a partir de ahí salen bien.</dd></div>
+<div><dt>Emojis y signos de puntuación por voz</dt><dd>También mayúsculas después del final de una frase.</dd></div>
+<div><dt>Sin textos de IA</dt><dd>SpeechPilot no se inventa nada. Las palabras son tuyas.</dd></div>
+</dl>
+</div></section>
+
+<section><div class="bahn teilung">
 <h2>Respuestas estándar con un clic</h2>
+<div>
 <p>Teclear los mismos datos y respuestas una y otra vez lleva más tiempo que escribir. Con
 SpeechPilot tus datos y respuestas estándar están en una barra junto al campo del chat:
 un clic y el texto aparece en el campo correcto. Lo configuras una vez y vale en cada
@@ -80,17 +105,31 @@ web en la que trabajes.</p>
 <p>Un perfil por sitio web con sus propios textos y campos de destino. Los atajos de
 voz llaman a los mismos textos, y una protección evita que el mismo texto salga dos
 veces por descuido.</p>
+</div>
+<figure>
+<div class="leiste" hidden>
+<div class="tasten"><button type="button" data-f="2">Soltero</button><button type="button" class="p" data-f="2">Soltera</button><button type="button" data-f="2">Divorciado</button><button type="button" class="p" data-f="2">Divorciada</button><button type="button" data-f="3">Relación</button><button type="button" class="p" data-f="3">Relación</button><button type="button" data-f="3">Amistad</button><button type="button" class="p" data-f="3">Amistad</button><button type="button" data-f="4">Senderismo</button><button type="button" class="p" data-f="4">Senderismo</button><button type="button" data-f="4">Yoga</button><button type="button" class="p" data-f="4">Yoga</button></div>
+<div class="karten"><div class="karte"><b>Cliente</b><dl aria-live="polite"><div><dt>Nombre</dt><dd>Diego 42</dd></div><div><dt>Ciudad</dt><dd>Murcia</dd></div><div><dt>Estado civil</dt><dd></dd></div><div><dt>Busca</dt><dd></dd></div><div><dt>Aficiones</dt><dd></dd></div></dl></div><div class="karte"><b>Perfil</b><dl aria-live="polite"><div><dt>Nombre</dt><dd>Elena</dd></div><div><dt>Ciudad</dt><dd>Bilbao</dd></div><div><dt>Estado civil</dt><dd></dd></div><div><dt>Busca</dt><dd></dd></div><div><dt>Aficiones</dt><dd></dd></div></dl></div></div>
+</div>
+<figcaption>Pruébalo: haz clic en los botones. Recreación, personas inventadas.</figcaption>
+</figure>
+</div></section>
 
-
+<section class="farbig"><div class="bahn teilung">
 <h2>La página no escucha</h2>
+<div>
 <p>El reconocimiento se ejecuta en un área propia y aislada de la extensión y no en
 la página en la que estás: esa página no ve ni tu audio ni el texto reconocido, solo
 lo que escribes en su campo de entrada.</p>
 <p>El reconocimiento en sí lo hace Chrome con el reconocimiento de voz de Google, como
 en la mayoría de las extensiones de dictado. SpeechPilot no guarda ni la grabación ni
 el texto reconocido.</p>
+</div>
+</div></section>
 
+<section><div class="bahn teilung">
 <h2>Pensado para escribir a diario</h2>
+<div>
 <p>Quien escribe mensajes todo el día conoce el problema: rara vez son textos largos,
 sino muchos cortos, y cada uno cuesta tiempo de tecleo. Hablar es más rápido que
 escribir, y por bastante: la mayoría de las personas pronuncia varias veces más
@@ -101,29 +140,51 @@ siguiente.</p>
 
 <p><a href="/es/bilder.html">Ver las imágenes: barra, macros y ajustes</a></p>
 <p><a href="/es/anleitung.html">Leer el manual completo de SpeechPilot: dictado, sustituciones, emojis y macros</a></p>
+</div>
+</div></section>
 
+<section class="nicht"><div class="bahn teilung">
 <h2>Qué no hace</h2>
+<div>
 <p>Sin cuenta de usuario. Sin registro. Sin publicidad ni seguimiento. Tus macros y
 listas están en tu navegador, no en un servidor. La exportación a un archivo está desde
 el principio: lo que introduces sigue siendo tuyo.</p>
+</div>
+</div></section>
 
+<section id="preis"><div class="bahn teilung">
 <h2>Precio</h2>
-<p>Dictar y corregir es gratis. Los bloques de texto, la barra y los perfiles se
-desbloquean con una compra única o con la suscripción mensual. Los pedidos los gestiona Dodo Payments como vendedor (Merchant of Record); la factura y los impuestos vienen de él.</p>
-<p><strong><a href="https://checkout.dodopayments.com/buy/pdt_0NtUNuwFOBg5cVjriOUCu?quantity=1">Standard — <span class="xmas">19,20&nbsp;€ </span><span class="xmas-alt">24&nbsp;€</span></a>:</strong> reemplazos propios y palabras emoji.<br>
-<strong><a href="https://checkout.dodopayments.com/buy/pdt_0NtUNuic1QlZDQpGfzOnc?quantity=1">Complete — <span class="xmas">39,20&nbsp;€ </span><span class="xmas-alt">49&nbsp;€</span></a>:</strong> además macros y la barra con perfiles.<br>
-<strong><a href="https://checkout.dodopayments.com/buy/pdt_0Nur4gkrez4xIDLEuw9A8?quantity=1">Complete por suscripción — 9,90&nbsp;€ al mes</a>:</strong> las mismas funciones que Complete. Se renueva cada mes hasta que la canceles.<br>
-<strong>Complete 14 días gratis:</strong> desde la instalación, todo lo de Complete está desbloqueado — sin clave, sin registro, sin tarjeta. Después sigues con el dictado gratuito.</p>
-<p class="kaufen"><a class="knopf" href="https://checkout.dodopayments.com/buy/pdt_0NtUNuwFOBg5cVjriOUCu?quantity=1">Comprar Standard</a> <a class="knopf" href="https://checkout.dodopayments.com/buy/pdt_0NtUNuic1QlZDQpGfzOnc?quantity=1">Comprar Complete</a> <a class="knopf" href="https://checkout.dodopayments.com/buy/pdt_0Nur4gkrez4xIDLEuw9A8?quantity=1">Suscribirse por 9,90&nbsp;€ al mes</a></p>
-
+<div><p>Dictar y corregir es gratis. Los bloques de texto, la barra y los perfiles se
+desbloquean con una compra única o con la suscripción mensual. Los pedidos los gestiona Dodo Payments como vendedor (Merchant of Record); la factura y los impuestos vienen de él.</p></div>
+<div class="preise ganz">
+<div class="preis"><h3>Standard</h3><p class="summe"><span class="xmas">19,20&nbsp;€ </span><span class="xmas-alt">24&nbsp;€</span></p><p>Reemplazos propios y palabras emoji.</p><a class="knopf" href="https://checkout.dodopayments.com/buy/pdt_0NtUNuwFOBg5cVjriOUCu?quantity=1">Comprar Standard</a></div>
+<div class="preis voll"><h3>Complete</h3><p class="summe"><span class="xmas">39,20&nbsp;€ </span><span class="xmas-alt">49&nbsp;€</span></p><p>Además macros y la barra con perfiles.</p><a class="knopf" href="https://checkout.dodopayments.com/buy/pdt_0NtUNuic1QlZDQpGfzOnc?quantity=1">Comprar Complete</a></div>
+<div class="preis"><h3>Complete por suscripción</h3><p class="summe">9,90&nbsp;€ <small>al mes</small></p><p>Las mismas funciones que Complete. Se renueva cada mes hasta que la canceles.</p><a class="knopf" href="https://checkout.dodopayments.com/buy/pdt_0Nur4gkrez4xIDLEuw9A8?quantity=1">Suscribirse por 9,90&nbsp;€ al mes</a></div>
+</div>
+<div>
+<p><strong>Complete 14 días gratis:</strong> desde la instalación, todo lo de Complete está desbloqueado — sin clave, sin registro, sin tarjeta. Después sigues con el dictado gratuito.</p>
 <p>En qué se diferencia SpeechPilot de Yaptxt, Voice In y Dragon: <a href="/es/vergleich.html">ver la comparativa</a>.</p>
+</div>
+</div></section>
+
+<section><div class="bahn teilung">
 <h2>Contacto</h2>
+<div>
 <p>Preguntas, errores, sugerencias: <a href="mailto:contact@speechpilot.vip">contact@speechpilot.vip</a></p>
+</div>
+</div></section>
 
 </main>
 
 <footer><div class="bahn">
-  © 2026 <a href="https://liofree.com/es/">Liofree Software</a> · <a href="/es/bilder.html">Imágenes</a> · <a href="/es/nutzung.html">Condiciones</a> · <a href="/es/erstattung.html">Reembolsos</a> · <a href="/es/datenschutz.html">Privacidad</a> · <a href="/es/impressum.html">Aviso legal</a> · <a href="mailto:contact@speechpilot.vip">contact@speechpilot.vip</a>
+  <p><span>© 2026 <a href="https://liofree.com/es/">Liofree Software</a></span>
+  <span><a href="/es/bilder.html">Imágenes</a></span>
+  <span><a href="/es/nutzung.html">Condiciones</a></span>
+  <span><a href="/es/erstattung.html">Reembolsos</a></span>
+  <span><a href="/es/datenschutz.html">Privacidad</a></span>
+  <span><a href="/es/impressum.html">Aviso legal</a></span>
+  <span><a href="mailto:contact@speechpilot.vip">contact@speechpilot.vip</a></span></p>
+  <a class="siegel" href="https://liofree.com/es/"><img src="/bilder/ki-ready-es.svg" alt="Lista para IA – Liofree" width="127" height="60" loading="lazy"></a>
 </div></footer>
 </body>
 </html>

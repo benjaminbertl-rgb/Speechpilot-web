@@ -1,72 +1,220 @@
-/* Layout, Schrift, Knoepfe wie liofree.com; Farben wie die App (Ben 01.12.) */
-@font-face{font-family:"Onest";src:url("/fonts/onest.woff2") format("woff2");font-weight:300 700;font-display:swap}
-:root{--grund:#0b1120;--platte:#131c30;--schrift:#c3cee1;--hell:#f2f6fc;--blass:#8fa0bd;--rand:rgba(255,255,255,.12);--akzent:oklch(0.62 0.15 250);--akzent-hell:oklch(0.76 0.11 250);color-scheme:dark}
-*{box-sizing:border-box}
-body{margin:0;background:var(--grund);color:var(--schrift);font:400 1.0625rem/1.65 "Onest",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-.bahn{max-width:780px;margin:0 auto;padding:0 clamp(16px,5vw,24px)}
-header{border-bottom:1px solid var(--rand);background:var(--platte)}
-header .bahn{max-width:1180px;display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;padding-top:16px;padding-bottom:16px}
-.marke{display:inline-flex;align-items:center;gap:9px;color:var(--hell);font-weight:600;font-size:1.25rem;letter-spacing:-.02em;text-decoration:none}
-.marke img{border-radius:6px}
-.von{margin-right:auto;color:var(--blass);font-size:.8rem;text-decoration:none;border:1px solid var(--rand);border-radius:999px;padding:1px 10px}
-.von:hover{color:var(--hell);border-color:var(--blass)}
-nav{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;min-width:0;font-size:.93rem}
-nav a{color:var(--blass);text-decoration:none}
-nav a:hover{color:var(--hell)}
-.sprachen{display:flex;gap:2px;border:1px solid var(--rand);border-radius:999px;padding:2px}
-.sprachen a{padding:1px 9px;border-radius:999px;font-size:.8rem}
-.sprachen a.aktiv{background:var(--rand);color:var(--hell)}
-h1,h2,h3{color:var(--hell);font-weight:650;letter-spacing:-.025em}
-h1{font-size:clamp(2.4rem,6vw,3.8rem);line-height:1.02;letter-spacing:-.04em;margin:clamp(40px,8vw,72px) 0 18px}
-@media (max-width:480px){h1{hyphens:auto;overflow-wrap:break-word}}
-h2{font-size:1.45rem;line-height:1.2;margin:48px 0 12px;padding-top:28px;border-top:1px solid var(--rand)}
-h3{font-size:1.12rem;line-height:1.3;margin:28px 0 8px}
-p{margin:0 0 14px}
-a{color:var(--akzent-hell);text-underline-offset:3px}
-a:hover{color:var(--hell)}
-:focus-visible{outline:2px solid var(--akzent-hell);outline-offset:3px;border-radius:4px}
-ul{padding-left:20px}
-li{margin-bottom:6px}
-strong,b{color:var(--hell);font-weight:600}
-em{color:var(--blass);font-style:normal}
-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem}
-th,td{border-bottom:1px solid var(--rand);padding:9px 11px;text-align:left;vertical-align:top}
-th{color:var(--hell);background:var(--platte)}
-code,pre{font-family:ui-monospace,Consolas,monospace;font-size:.9em}
-code{color:var(--akzent-hell)}
-pre{background:var(--platte);border:1px solid var(--rand);border-radius:10px;padding:14px;overflow-x:auto}
-.vorspann{font-size:clamp(1.1rem,1.6vw,1.25rem);color:var(--schrift);max-width:38rem;margin-bottom:28px}
-.kachel{background:var(--platte);border:1px solid var(--rand);border-radius:14px;padding:22px 24px;margin:18px 0}
-.knopf{display:inline-block;background:var(--akzent);color:#fff;text-decoration:none;padding:12px 22px;border-radius:999px;font-weight:600;border:1px solid var(--akzent);transition:background .15s}
-.knopf:hover{background:var(--akzent-hell);border-color:var(--akzent-hell);color:#fff}
-.kaufen .knopf{margin:0 8px 8px 0}
-.luecke{height:40px}
-footer{border-top:1px solid var(--rand);background:var(--platte);margin-top:80px;padding:32px 0;color:var(--blass);font-size:.92rem}
-footer a{color:var(--blass)}
-footer a:hover{color:var(--hell)}
-.hinweis{background:rgba(160,60,50,.14);border-left:3px solid #C0675A;padding:12px 16px;border-radius:8px;color:#E7C9C3;font-size:.95rem}
+/* SpeechPilot-Website. Farben = die der Erweiterung: Blau (Kunde), Rot (Profil), Orange (gerade eingetragen). */
+@font-face{font-family:"Onest";src:url("/fonts/onest.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{
+  --blau:#005fae;--blau-tief:#003f78;--rot:#a8231f;--orange:#ffb45a;
+  --grund:#fff;--hell:#eef4fa;--tinte:#12202f;--text:#2f3f50;--blass:#566779;--linie:#cfdbe7;
+  --geraet:#1b2436;--geraet-2:#28344c;--geraet-text:#e9eff7;--geraet-blass:#a9b6c8;
+  --rand:clamp(18px,5vw,40px);--luft:clamp(60px,8vw,108px);--spalt:clamp(24px,5vw,72px);
+  color-scheme:light}
+*,::before,::after{box-sizing:border-box}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--grund);color:var(--text);font:400 1.0625rem/1.6 "Onest",system-ui,sans-serif;font-size-adjust:from-font;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+.bahn{max-width:calc(1180px + 2*var(--rand));margin-inline:auto;padding-inline:var(--rand)}
+h1,h2,h3{color:var(--tinte);text-wrap:balance;margin:0}
+h1{font-weight:750;font-size:clamp(2.5rem,1.5rem + 3.6vw,4.5rem);line-height:1.02;letter-spacing:-.035em}
+h2{font-weight:700;font-size:clamp(1.7rem,1.25rem + 1.7vw,2.6rem);line-height:1.1;letter-spacing:-.028em}
+h3{font-weight:650;font-size:1.2rem;line-height:1.3;letter-spacing:-.01em}
+p{margin:0 0 1em;max-width:66ch;text-wrap:pretty}
+p:last-child{margin-bottom:0}
+a{color:var(--blau);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+strong,b{color:var(--tinte);font-weight:650}
+em{font-style:normal;color:var(--blass)}
+ul,ol{padding-left:1.25em;margin:0 0 1em;max-width:66ch}
+li{margin-bottom:.4em}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:4px}
+main:not(.start) :focus-visible,.hell :focus-visible{outline-color:var(--blau)}
+code,pre,kbd{font-family:ui-monospace,Consolas,monospace;font-size:.9em}
+img{max-width:100%}
 
-/* Bilder */
-figure{margin:20px 0}
-figure img{display:block;width:100%;height:auto;border:1px solid var(--rand);border-radius:14px}
-figcaption{color:var(--blass);font-size:.9rem;margin-top:8px}
-figure.schmal img{max-width:360px;margin:0 auto}
+/* Kopf */
+header{background:var(--blau);color:#fff}
+header .bahn{display:flex;align-items:center;gap:14px;min-height:76px}
+header a{color:#fff;text-decoration:none}
+header a:hover{text-decoration:underline}
+.marke{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:1.25rem;letter-spacing:-.02em}
+.marke img{width:34px;height:34px}
+.von{font-size:.875rem;margin-right:auto;padding-top:.2em}
+header nav{font-size:.95rem}
+#menue{display:flex;gap:4px 20px;position:static;margin:0;padding:0;border:0;background:none;color:inherit;width:auto;overflow:visible}
+#menue a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.45em}
+.menue-knopf{display:none;font:600 1rem "Onest",system-ui,sans-serif;color:#fff;background:var(--blau-tief);border:0;border-radius:8px;min-height:44px;padding:0 16px;cursor:pointer}
+.sprachen{display:flex;margin-left:8px;font-size:.875rem}
+.sprachen a{display:grid;place-items:center;min-width:34px;min-height:32px;border-radius:6px}
+.sprachen a.aktiv{background:#fff;color:var(--blau);font-weight:700}
+@media (max-width:1120px){
+  .menue-knopf{display:block}
+  #menue{display:none}
+  #menue:popover-open{display:grid;gap:0;position:fixed;inset:70px var(--rand) auto auto;width:min(300px,calc(100vw - 2*var(--rand)));padding:10px;background:#fff;border-radius:12px;box-shadow:0 18px 50px rgba(0,30,60,.35);max-height:calc(100dvh - 90px);overflow:auto}
+  #menue a{color:var(--tinte);padding:11px 14px;border-radius:6px;font-size:1.0625rem}
+  #menue a[aria-current]{background:var(--hell);text-decoration:none;font-weight:650}
+}
+@media (max-width:480px){.von{display:none}.marke{margin-right:auto}.sprachen{margin-left:0}header .bahn{gap:8px}.marke span{display:none}}
 
-/* Weihnachtsaktion XMAS26 – ohne JS und ausserhalb 01.12.–06.01. unsichtbar (aktion.js) */
+/* Knoepfe: eckig-rund wie die Tasten der Leiste */
+.knopf{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 26px;border-radius:10px;background:var(--blau);color:#fff;font-weight:650;text-decoration:none;line-height:1.25;text-align:center}
+.knopf:hover{background:var(--blau-tief);text-decoration:none}
+
+/* Pegel: die Unterkante des blauen Kopfs ist ein Aussteuerungspegel, er schlaegt aus, solange diktiert wird */
+.pegel{position:relative;height:84px;overflow:hidden}
+.pegel::before,.pegel::after{content:"";position:absolute;inset:0;background:var(--blau);transform-origin:top;mask:var(--balken) 50% 0/720px 84px repeat-x}
+.pegel::before{--balken:url("/bilder/pegel-1.svg")}
+.pegel::after{--balken:url("/bilder/pegel-2.svg")}
+.kopf + .pegel{height:42px}
+.kopf + .pegel::before,.kopf + .pegel::after{mask-size:720px 42px}
+@media (prefers-reduced-motion:no-preference){
+  .spricht + .pegel::before{animation:pegel .42s ease-in-out infinite alternate}
+  .spricht + .pegel::after{animation:pegel .29s ease-in-out infinite alternate-reverse}
+}
+@keyframes pegel{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+
+/* Startseite: Buehne */
+.buehne{background:var(--blau);color:#fff;padding-block:clamp(28px,4.5vw,60px) clamp(28px,4vw,56px)}
+.buehne h1{color:#fff;font-weight:800;font-size:clamp(3.4rem,1rem + 7.7vw,7.7rem);line-height:.95;letter-spacing:-.038em;margin-left:-.04em}
+.en .buehne h1,.es .buehne h1{font-size:clamp(3rem,1rem + 6.3vw,6.5rem)}
+.cursor{display:inline-block;width:.055em;height:.82em;margin-left:.08em;background:var(--orange);vertical-align:-.06em}
+@media (prefers-reduced-motion:no-preference){.cursor{animation:blinken 1.06s steps(1) 4}}
+@keyframes blinken{50%{opacity:0}}
+.buehne .zwei{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,4vw,56px);align-items:start;margin-top:clamp(28px,4vw,52px)}
+.buehne .vorspann{font-size:clamp(1.15rem,1rem + .5vw,1.35rem);line-height:1.5;margin-bottom:28px;max-width:34em}
+.buehne .knopf{background:#fff;color:var(--blau)}
+.buehne .knopf:hover{background:var(--orange);color:var(--tinte)}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+
+/* Diktat-Vorfuehrung */
+figure{margin:0}
+figcaption{font-size:.9rem;color:var(--blass);margin-top:12px;max-width:66ch}
+.probe{background:var(--geraet);color:var(--geraet-text);border-radius:14px;padding:18px;line-height:1.45}
+.blase{width:fit-content;max-width:86%;padding:10px 14px;background:var(--geraet-2);border-radius:12px 12px 12px 3px;margin:0 0 14px}
+.feld{background:#111827;border:1px solid #46546d;border-radius:10px;padding:14px 16px;margin:0;max-width:none;min-height:7.4em;font-size:1.125rem;text-wrap:wrap}
+.feld .cursor{width:2px;height:1.1em;margin-left:2px;vertical-align:-.18em}
+.spricht .feld span:not(.da,.cursor){opacity:0}
+.fuss{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:14px;min-height:64px}
+.fuss button{font:600 1rem "Onest",system-ui,sans-serif;color:var(--geraet-text);background:var(--geraet-2);border:0;border-radius:8px;min-height:44px;padding:0 16px;cursor:pointer}
+.fuss button:hover{background:#364562}
+.mikro{width:64px;height:64px;margin-left:auto;border-radius:50%;flex:none}
+.spricht .mikro{box-shadow:0 0 0 4px #d8443d}
+.buehne figcaption{color:#dbe9f7}
+
+/* Weihnachtsaktion XMAS26 – ausserhalb 01.12.–06.01. unsichtbar (aktion.js) */
 .aktion,.xmas{display:none}
-.xmas-an .aktion{display:flex;gap:16px;align-items:flex-start;background:rgba(34,197,94,.08);border:1px solid rgba(34,197,94,.35);border-radius:14px;padding:18px 22px;margin:26px 0 0}
+.xmas-an .aktion{display:flex;gap:16px;align-items:flex-start;background:#fff;color:var(--text);border-radius:12px;padding:18px 20px;margin-top:28px}
 .xmas-an .xmas{display:inline}
-.xmas-an .xmas-alt{text-decoration:line-through;color:var(--blass);font-weight:400}
-.aktion-baum{flex:none;color:#4ade80;margin-top:2px}
-.aktion p{margin:0 0 6px}
-.aktion p:last-child{margin:0}
-.aktion-titel{color:var(--hell);font-weight:600;font-size:17px}
-.aktion a{color:var(--hell);text-decoration:none;border-bottom:1px solid rgba(74,222,128,.5)}
-.aktion a:hover{border-bottom-color:#4ade80}
-.aktion strong{color:#86efac}
+.xmas-an .xmas-alt{text-decoration:line-through;text-decoration-thickness:1px;color:var(--blass);font-weight:400;font-size:.55em;letter-spacing:0}
+.aktion-baum{flex:none;color:#1d7a46}
+.aktion p{margin:0 0 4px}
+.aktion-titel{color:var(--tinte);font-weight:700;font-size:1.125rem}
 .aktion s{color:var(--blass)}
-.aktion-klein{font-size:14px;color:var(--blass)}
-.aktion-code{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--hell);border:1px dashed rgba(74,222,128,.6);border-radius:6px;padding:1px 7px;letter-spacing:.06em;white-space:nowrap}
-@media (max-width:480px){.aktion{padding:14px 15px;gap:12px}.aktion-baum{width:24px;height:28px}}
+.aktion-klein{font-size:.925rem;color:var(--blass)}
+.aktion-code{font-weight:700;color:var(--tinte);white-space:nowrap}
 
-@media (max-width:480px){.knopf + span{display:block;margin-top:10px}}
+/* Startseite: Abschnitte, ueberall dieselbe Teilung 5:7 */
+.start section:not(.buehne){padding-block:var(--luft)}
+.start section:not(.buehne) + section:not(.farbig,.nicht){padding-top:0}
+.start section.farbig{background:var(--hell);margin-bottom:var(--luft)}
+.teilung{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:var(--spalt);row-gap:20px;align-items:baseline}
+.teilung > *{grid-column:2}
+.teilung > h2{grid-column:1}
+.teilung > figure,.teilung > .ganz{grid-column:1/-1;margin-block:20px 16px}
+.bild img{display:block;width:100%;height:auto;border-radius:14px}
+
+/* Funktionen als Tasten der Leiste */
+.tasten-liste{margin:clamp(28px,4vw,48px) 0 0;display:grid;gap:10px}
+.tasten-liste div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:var(--spalt)}
+.tasten-liste dt{background:var(--blau);color:#fff;font-weight:650;font-size:1.125rem;line-height:1.3;border-radius:8px;padding:16px 20px;display:flex;align-items:center}
+.tasten-liste dd{margin:0;padding-block:14px;align-self:center;max-width:66ch}
+
+/* Leiste zum Ausprobieren */
+.leiste{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(16px,3vw,32px);background:var(--geraet);color:var(--geraet-text);border-radius:14px;padding:clamp(14px,2.4vw,28px)}
+.leiste[hidden]{display:none}
+.tasten{display:grid;grid-template-columns:1fr 1fr;gap:6px;grid-auto-rows:1fr}
+.tasten button{font:500 1rem/1.2 "Onest",system-ui,sans-serif;text-align:left;color:#fff;background:var(--blau);border:0;border-radius:7px;min-height:44px;padding:8px 12px;cursor:pointer;overflow-wrap:anywhere}
+.tasten button.p{background:var(--rot)}
+.tasten button:hover{filter:brightness(1.2)}
+.tasten button:active{translate:0 1px}
+.karten{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,20px)}
+.karte{background:#2d3036;border-radius:9px;overflow:hidden}
+.karte b{display:block;color:#fff;background:var(--blau);padding:8px 14px}
+.karte + .karte b{background:var(--rot)}
+.karte dl{margin:0;padding:4px 14px 10px}
+.karte dl div{padding:9px 0;border-bottom:1px solid #50555e}
+.karte dl div:last-child{border:0}
+.karte dt{font-size:.875rem;color:var(--geraet-blass)}
+.karte dd{margin:0;min-height:1.6em;font-weight:500}
+.karte dd.neu{color:var(--orange)}
+
+/* Rotes Band: was es nicht tut */
+.start section.nicht{background:var(--rot);color:#fff;margin-bottom:var(--luft);padding-block:clamp(56px,7vw,96px)}
+.nicht h2{color:#fff}
+.nicht p{font-size:clamp(1.25rem,1rem + 1vw,1.7rem);line-height:1.4;font-weight:500;letter-spacing:-.01em}
+
+/* Preise */
+.preise{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+.preis{display:grid;grid-template-rows:subgrid;grid-row:span 4;row-gap:12px;border:2px solid var(--linie);border-radius:14px;padding:clamp(20px,2.4vw,30px)}
+.preis.voll{background:var(--blau);border-color:var(--blau);color:#fff}
+.preis > *{margin:0}
+.preis h3{font-size:1.25rem}
+.preis .summe{color:var(--tinte);font-weight:750;font-size:clamp(2.1rem,1.4rem + 1.7vw,3rem);line-height:1.1;letter-spacing:-.035em}
+.preis .summe small{font-size:1.0625rem;font-weight:500;letter-spacing:0}
+.preis.voll :is(h3,.summe){color:#fff}
+.xmas-an .preis.voll .xmas-alt{color:#dbe9f7}
+.preis.voll .knopf{background:#fff;color:var(--blau)}
+.preis.voll .knopf:hover{background:var(--orange);color:var(--tinte)}
+.preis .knopf{align-self:end}
+
+/* Unterseiten */
+.kopf{background:var(--blau);color:#fff;padding-block:clamp(24px,4vw,52px) clamp(28px,4vw,48px)}
+.kopf h1{color:#fff;max-width:18em}
+.kopf p{margin:18px 0 0;font-size:clamp(1.1rem,1rem + .4vw,1.25rem);line-height:1.5}
+.inhaltsseite{padding-top:clamp(36px,5vw,64px);padding-bottom:var(--luft)}
+.inhaltsseite > h2{font-size:clamp(1.45rem,1.2rem + .9vw,1.9rem);margin:2em 0 .6em}
+.inhaltsseite > h2:first-child{margin-top:0}
+.inhaltsseite > h3{margin:1.8em 0 .5em}
+.fragen section{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:var(--spalt);row-gap:10px;padding-block:clamp(24px,3vw,36px);border-top:2px solid var(--linie)}
+.fragen section:first-of-type{border-top:0;padding-top:0}
+.fragen h2{font-size:clamp(1.25rem,1.1rem + .6vw,1.5rem);line-height:1.25;letter-spacing:-.015em}
+.einladung{background:var(--hell);border-radius:14px;padding:clamp(20px,3vw,36px);margin-top:40px;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+.einladung p{margin:0}
+.kachel{background:var(--hell);border-radius:14px;padding:22px 26px;margin:22px 0}
+.bilder figure + figure{margin-top:clamp(36px,5vw,64px)}
+.tabelle{overflow-x:auto;margin:28px 0;border:2px solid var(--linie);border-radius:14px}
+.tabelle table{margin:0}
+table{border-collapse:collapse;width:100%;margin:20px 0;font-size:1rem;line-height:1.45}
+th,td{padding:12px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--linie)}
+th{color:var(--tinte);font-weight:650}
+.tabelle tr:last-child > *{border-bottom:0}
+.vergleich tr > *{min-width:150px}
+.vergleich tr > :first-child{position:sticky;left:0;background:#fff;min-width:140px}
+.vergleich tr > :nth-child(2){background:var(--hell)}
+.hinweis{background:#fbeceb;border-radius:10px;padding:14px 18px}
+
+/* Fuss */
+footer{background:#0b2238;color:#c3d2e1;padding-block:44px;font-size:.95rem}
+footer .bahn{display:flex;flex-wrap:wrap;gap:28px 40px;align-items:center;justify-content:space-between}
+footer p{max-width:none;margin:0;display:flex;flex-wrap:wrap;gap:6px 22px}
+footer a{color:#e9eff7}
+.siegel{display:block;flex:none}
+.siegel img{display:block;width:127px;height:60px}
+
+@media (max-width:820px){
+  .buehne .zwei,.teilung,.leiste,.tasten-liste div,.fragen section,.preise{grid-template-columns:minmax(0,1fr)}
+  .teilung > *{grid-column:1}
+  .tasten-liste{gap:18px}
+  .preis{grid-row:auto;grid-template-rows:none}
+  .preis .knopf{margin-top:8px}
+  .pegel{height:56px}
+  .pegel::before,.pegel::after{mask-size:480px 56px}
+}
+@media (max-width:480px){
+  h1{hyphens:auto}
+  .buehne h1{hyphens:manual}
+  .cta .knopf,.preis .knopf,.einladung .knopf{width:100%}
+  .aktion{padding:16px}
+  .vergleich tr > *{min-width:136px}
+  .vergleich tr > :first-child{min-width:142px;font-size:.92rem}
+  th,td{padding:10px 12px}
+  .karte b,.karte dl{padding-inline:10px}
+}
+@media (max-width:480px){.inhaltsseite > table :is(th,td){padding-inline:0 12px;overflow-wrap:anywhere}.inhaltsseite > table :is(td,th):last-child{padding-right:0}.inhaltsseite > table kbd{white-space:normal}}
+@media (max-width:359px){header .bahn{gap:4px}.marke{font-size:1.05rem;gap:6px}.menue-knopf{padding:0 11px}.sprachen a{min-width:29px}}
+@media print{header,footer,.pegel{display:none}.kopf{background:none;padding:0 0 12pt}.kopf h1,.kopf p{color:#000}}
