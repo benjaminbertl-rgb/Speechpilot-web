@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Manual de SpeechPilot – dictado por voz y plantillas en Chrome</title>
+<title>Manual de SpeechPilot: dictado por voz y plantillas en Chrome</title>
 <meta name="description" content="El manual completo de SpeechPilot: dictado, sustituciones, emojis, plantillas, barra y licencia.">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="128x128" href="/icon-128.png">
@@ -27,7 +27,7 @@
 </div></header>
 <main>
 <div class="kopf"><div class="bahn">
-<h1>SpeechPilot — Manual</h1>
+<h1>Manual de SpeechPilot</h1>
 <p class="vorspann">Dictar en vez de teclear: lo que dices aparece en el campo donde
 está el cursor. Este manual explica todo lo que hace la extensión, desde el primer
 clic hasta las plantillas, la barra y la licencia.</p>
@@ -55,7 +55,7 @@ clic hasta las plantillas, la barra y la licencia.</p>
 <h3>Instalar</h3>
 <p>Abre SpeechPilot en la Chrome Web Store y pulsa <b>Añadir</b>. En extensiones nuevas
 Chrome muestra el aviso «La navegación segura mejorada aún no confía en esta extensión».
-Es normal en cualquier ficha recién publicada y desaparece con el tiempo — pulsa
+Es normal en cualquier ficha recién publicada y desaparece con el tiempo. Pulsa
 <b>Añadir de todos modos</b>.</p>
 
 <h3>Activar</h3>
@@ -79,7 +79,8 @@ fija SpeechPilot con la chincheta.</p>
 <h3>Abrir los ajustes</h3>
 <p>Clic derecho en el icono de SpeechPilot → <b>Opciones</b>. Ahí están todas las
 pestañas: SpeechPilot (los ajustes), plantillas, emojis, sustituciones, barra, contador de
-mensajes, licencia y esta ayuda.</p>
+mensajes, licencia y esta ayuda. Abajo del todo está el enlace a Liofree, el fabricante de
+SpeechPilot.</p>
 
 <h2 id="dictar">2. Dictar</h2>
 
@@ -170,6 +171,10 @@ guardar.</p>
 <tr><td>Mostrar la barra de plantillas en la página</td>
     <td>Muestra, por grupo de letra, la última plantilla usada. Se puede
         desplazar.</td></tr>
+<tr><td>Aviso de festivos</td>
+    <td>Una casilla por país: Alemania, Austria y Suiza. Con la interfaz en alemán están
+        activadas las tres al principio; si no, ninguna. Visible con Complete, con la
+        suscripción y durante los primeros 14 días de prueba. Véase <a href="#barra">La barra</a>.</td></tr>
 <tr><td>Atajo de teclado</td>
     <td>Lo eliges tú: <b>cambiar</b> abre la página de Chrome
         <em>chrome://extensions/shortcuts</em>. Haz clic allí en el campo de SpeechPilot
@@ -307,11 +312,50 @@ desplegables, los botones de texto y, al final, el bloque <b>Cliente / Yo</b>.</
 <tr><th>Perfil compacto</th><td>activar o desactivar las tarjetas «Cliente» y «Perfil» para este perfil de la barra; el relleno automático sigue funcionando. El botón aparece cuando el chat está vinculado o la página tiene campos adecuados. <kbd>Mayús</kbd>+clic indica a la extensión dónde están cliente y perfil en la página, <kbd>Alt</kbd>+clic lo deshace.</td></tr>
 </table>
 
+<h3>Aviso de festivos</h3>
+<p>Entre las listas desplegables y <b>Perfil compacto</b>, la barra muestra los festivos oficiales
+desde hoy hasta dentro de siete días, para Alemania, Austria y Suiza. También aparecen
+Nochebuena y Nochevieja, con la nota «no es festivo oficial». Si no hay ninguno, la línea no
+aparece. El aviso de festivos está incluido en Complete y en la suscripción, y también funciona
+durante los primeros 14 días de prueba.</p>
+<ul>
+  <li><b>Verde:</b> faltan más de tres días. <b>Amarillo:</b> faltan tres días o menos.
+      <b>Rojo:</b> hoy.</li>
+  <li>Junto al nombre pone dónde es festivo. Al pasar el ratón por encima se ven las
+      regiones completas. No se incluyen los días que solo celebra un único cantón suizo.</li>
+  <li>El mismo día aparece una sola vez el aviso «Hoy es festivo», al activar SpeechPilot
+      por primera vez. En Nochebuena y Nochevieja pone «Hoy: Nochebuena» u «Hoy: Nochevieja».
+      Un clic lo cierra; si no, desaparece a los 15 segundos.</li>
+  <li>Los países se eligen en la primera pestaña, en <b>General</b>.</li>
+</ul>
+
+<figure><a href="/bilder/anleitung/feiertage-es.webp"><img src="/bilder/anleitung/feiertage-es.webp" alt="Aviso de festivos en la barra y mensaje del mismo día" width="1080" height="520" loading="lazy"></a></figure>
+
+<h3>Tarjetas «Cliente» y «Perfil»</h3>
+<p>Con <b>Perfil compacto</b>, SpeechPilot muestra los campos de perfil de la página en dos
+tarjetas pequeñas: en azul el cliente, en rojo tu perfil. En naranja aparece lo que se acaba
+de rellenar automáticamente.</p>
+<ul>
+  <li><b>Uno debajo de otro:</b> Así aparecen las tarjetas al principio. El nombre del campo
+      va en pequeño y en negrita, el texto corto al lado y el largo debajo, a todo lo ancho.</li>
+  <li><b>Dos columnas:</b> El símbolo <svg viewBox="0 0 12 12" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true" style="vertical-align:-.12em"><path d="M1 1h4v10H1zM7 1h4v10H7z"/></svg> junto a las tres <b>A</b> cambia la vista: a la
+      izquierda los nombres, a la derecha el texto. Otro clic vuelve a la vista anterior.
+      SpeechPilot recuerda tu elección para las dos tarjetas y todas las webs.</li>
+  <li><b>Tamaño de letra:</b> Las tres <b>A</b> de la barra de título, en cada tarjeta por
+      separado.</li>
+  <li><b>Cambiar:</b> Haz clic en el texto. Los campos vacíos están abajo con un <b>+</b>.
+      <kbd>Intro</kbd> guarda, <kbd>Esc</kbd> cancela.</li>
+  <li><b>Posición:</b> Arrastra la barra de título para mover la tarjeta, tira del borde
+      izquierdo o derecho para ensancharla y haz clic en la barra de título para plegarla.</li>
+</ul>
+
+<figure><a href="/bilder/anleitung/karten-es.webp"><img src="/bilder/anleitung/karten-es.webp" alt="La misma tarjeta con los campos uno debajo de otro y en dos columnas" width="1080" height="400" loading="lazy"></a></figure>
+
 <h3>Botones de texto</h3>
 <p>Cada fila tiene un botón azul (izquierda) y uno rojo (derecha), cada uno con su
 propio texto.</p>
 <ul>
-  <li><b>Poner el texto:</b> clic derecho en el botón. Un botón todavía vacío (—) abre la
+  <li><b>Poner el texto:</b> clic derecho en el botón. Un botón todavía vacío abre la
       entrada también con un clic normal.</li>
   <li><b>Borrar el texto:</b> vacía la entrada y pulsa <b>Aceptar</b>.
       <b>Cancelar</b> deja el texto como está.</li>
@@ -348,7 +392,7 @@ perfiles.</p>
 se cierra sola a los pocos segundos, o al momento con un segundo clic, con
 <kbd>Esc</kbd> o con un clic en la página.</p>
 
-<h3>Cliente / Yo — nombre y lugar</h3>
+<h3>Cliente / Yo: nombre y lugar</h3>
 <p>Al final de la barra, nombre y lugar aparecen dos veces: a la izquierda (azul) para
 el cliente, a la derecha (rojo) para ti. Vincula cada casilla una vez
 (<kbd>Mayús</kbd>+clic y luego el campo). Con el relleno automático activado, la barra
@@ -406,7 +450,7 @@ sin licencia.</p>
 <tr><td>Versión gratuita</td>
     <td>Dictado, puntuación de serie, mayúsculas.</td></tr>
 <tr><td>Standard</td><td>Además, sustituciones propias y palabras de emoji propias.</td></tr>
-<tr><td>Complete</td><td>Además, plantillas y la barra en la página.</td></tr>
+<tr><td>Complete</td><td>Además, plantillas, la barra en la página y el aviso de festivos.</td></tr>
 </table>
 
 <h3>Activar</h3>
