@@ -509,6 +509,21 @@ ohne die Seite neu zu laden.</p>
 <tr><td>Es tut sich nichts beim Sprechen</td>
     <td>Mikrofon nicht freigegeben. Die Frage steht oben in der Adressleiste. Sonst
         über das Symbol links in der Adressleiste erlauben.</td></tr>
+<tr><td style="min-width:7.5em">Erste Wörter beim Diktieren fehlen immer wieder</td>
+    <td>Bei einem USB-Mikrofon kann das am Energiesparen von Windows liegen: Das
+        Mikrofon schläft ein und braucht einen Moment, bis es wieder da ist. So
+        schaltest du das probeweise ab (Windows 10 und 11):
+        <kbd>Windows</kbd>+<kbd>R</kbd> drücken, <em>powercfg.cpl</em> eingeben,
+        <kbd>Enter</kbd>. Beim aktiven Plan auf
+        <b>Energiesparplaneinstellungen ändern</b>, dann auf <b>Erweiterte
+        Energieeinstellungen ändern</b>. Unter <b>USB-Einstellungen</b> die
+        <b>Einstellung für selektives USB-Energiesparen</b> auf <b>Deaktiviert</b>
+        stellen, am Laptop für Akku und Netzbetrieb.<br>
+        Auf manchen Laptops fehlt dieser Eintrag. Dann Rechtsklick auf den
+        Startknopf, <b>Geräte-Manager</b>, <b>USB-Controller</b>, Doppelklick auf
+        <b>USB-Root-Hub</b>, Reiter <b>Energieverwaltung</b>: den Haken bei
+        <b>Computer kann das Gerät ausschalten, um Energie zu sparen</b>
+        entfernen. Gibt es mehrere USB-Root-Hubs, bei jedem.</td></tr>
 <tr><td>Text landet im falschen Feld</td>
     <td>Der Cursor stand woanders. Ins gewünschte Feld klicken; für feste Ziele die
         Knöpfe der Leiste verknüpfen.</td></tr>

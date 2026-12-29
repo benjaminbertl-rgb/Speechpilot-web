@@ -494,6 +494,21 @@ reload the page.</p>
 <tr><td>Nothing happens when you speak</td>
     <td>The microphone has not been allowed. The prompt is in the address bar.
         Otherwise allow it via the icon on the left of the address bar.</td></tr>
+<tr><td style="min-width:7.5em">The first words keep going missing when you dictate</td>
+    <td>With a USB microphone, Windows power saving may be the cause: the microphone
+        goes to sleep and needs a moment to come back. To switch this off as a test
+        (Windows 10 and 11): press <kbd>Windows</kbd>+<kbd>R</kbd>, type
+        <em>powercfg.cpl</em> and press <kbd>Enter</kbd>. Next to the active plan,
+        click <b>Change plan settings</b>, then <b>Change advanced power
+        settings</b>. Under <b>USB settings</b>, set <b>USB selective suspend
+        setting</b> to <b>Disabled</b>, on a laptop both for battery and for mains
+        power.<br>
+        On some laptops this entry is missing. In that case, right-click the Start
+        button and open <b>Device Manager</b>, <b>Universal Serial Bus
+        controllers</b>, double-click <b>USB Root Hub</b> and, on the <b>Power
+        Management</b> tab, untick <b>Allow the computer to turn off this device to
+        save power</b>. If there are several USB Root Hubs, do this for each
+        one.</td></tr>
 <tr><td>Text lands in the wrong field</td>
     <td>The cursor was elsewhere. Click into the field you want; for fixed targets,
         link the bar's buttons.</td></tr>

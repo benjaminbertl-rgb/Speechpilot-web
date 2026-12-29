@@ -500,6 +500,21 @@ recargar la página.</p>
 <tr><td>No pasa nada al hablar</td>
     <td>Falta el permiso del micrófono: la pregunta está en la barra de direcciones. Si
         no, permítelo con el icono a la izquierda de esa barra.</td></tr>
+<tr><td style="min-width:7.5em">Al dictar faltan una y otra vez las primeras palabras</td>
+    <td>Con un micrófono USB puede deberse al ahorro de energía de Windows: el
+        micrófono se duerme y tarda un momento en volver. Para desactivarlo como
+        prueba (Windows 10 y 11): pulsa <kbd>Windows</kbd>+<kbd>R</kbd>, escribe
+        <em>powercfg.cpl</em> y pulsa <kbd>Intro</kbd>. En el plan activo, haz clic en
+        <b>Cambiar la configuración del plan</b> y luego en <b>Cambiar la
+        configuración avanzada de energía</b>. En <b>Configuración de USB</b>, pon la
+        <b>Configuración de suspensión selectiva de USB</b> en <b>Deshabilitado</b>;
+        en un portátil, tanto con batería como con corriente.<br>
+        En algunos portátiles falta esta opción. En ese caso, clic derecho en el botón
+        Inicio, <b>Administrador de dispositivos</b>, <b>Controladoras de bus serie
+        universal</b>, doble clic en <b>Concentrador raíz USB</b> y, en la pestaña
+        <b>Administración de energía</b>, quita la marca de <b>Permitir que el equipo
+        apague este dispositivo para ahorrar energía</b>. Si hay varios
+        concentradores raíz, hazlo en cada uno.</td></tr>
 <tr><td>El texto va al campo equivocado</td>
     <td>El cursor estaba en otro sitio. Haz clic en el campo deseado; para destinos
         fijos, vincula los botones de la barra.</td></tr>
